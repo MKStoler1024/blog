@@ -6,6 +6,14 @@ import GlitchText from '../GlitchText.vue'
 const { theme } = useData()
 const title = computed(() => theme.value.hello || theme.value.name || '')
 
+/* 首页 Banner 用站点封面图（亮/暗各一张，同构图）。
+   没配置图片时返回空串，模板会退回原来那套纯 CSS 秋景 */
+const photoLight = computed(() => theme.value.bannerCover || '')
+const photoDark = computed(() => theme.value.bannerDarkCover || photoLight.value)
+const photoStyle = computed(() => (photoLight.value
+  ? { '--photo-light': `url(${photoLight.value})`, '--photo-dark': `url(${photoDark.value})` }
+  : {}))
+
 /* motto 支持字符串数组。注意不能在渲染期随机取：SSR 与客户端各取一次会不一致，
    造成 hydration 失配（Vue 报 "Hydration completed but contains mismatches"）。
    这里先固定用第一句，挂载后再随机换一次 */
@@ -97,9 +105,12 @@ const leaves = leafSpecs.map(([x, size, dx, rot, dur, sway, color], index) => ({
 </script>
 
 <template>
-  <div class="banner">
+  <div class="banner" :class="{ 'has-photo': !!photoLight }">
     <!-- 秋景：纯装饰，读屏忽略 -->
     <div class="scene" aria-hidden="true">
+      <!-- 站点封面照：亮色/暗色各一张，靠 html[data-theme] 切换；
+           有照片时下面那些手绘层会被 CSS 整体隐藏 -->
+      <div v-if="photoLight" class="scene-photo" :style="photoStyle"></div>
       <div class="sky"></div>
       <div class="sun"></div>
 

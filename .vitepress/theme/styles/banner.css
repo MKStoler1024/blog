@@ -401,3 +401,47 @@
     --tree-scale: 0.6;
   }
 }
+
+/* --- 封面照模式 ---------------------------------------------------
+   站点配置了 cover（亮）/ darkCover（暗）时，首页 Banner 用照片替代手绘秋景；
+   没配置就保留上面那套纯 CSS 场景，作为零依赖的兜底。
+   照片之上压一层「中间径向 + 上下渐变」的遮罩，白色标题在任何一段天色上都读得清。
+   ---------------------------------------------------------------- */
+.banner.has-photo .scene > :not(.scene-photo) {
+  display: none;
+}
+
+.banner .scene .scene-photo {
+  position: absolute;
+  inset: 0;
+  background-image: var(--photo-light);
+  background-size: cover;
+  background-position: center 42%;
+  background-repeat: no-repeat;
+}
+
+html[data-theme='dark'] .banner .scene .scene-photo {
+  background-image: var(--photo-dark);
+}
+
+.banner .scene .scene-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 62% 55% at 50% 52%, rgba(12, 9, 7, 0.34), transparent 70%),
+    linear-gradient(180deg,
+      rgba(12, 9, 7, 0.34) 0%,
+      rgba(12, 9, 7, 0.1) 38%,
+      rgba(12, 9, 7, 0.12) 62%,
+      rgba(12, 9, 7, 0.5) 100%);
+}
+
+html[data-theme='dark'] .banner .scene .scene-photo::after {
+  background:
+    radial-gradient(ellipse 62% 55% at 50% 52%, rgba(0, 0, 0, 0.18), transparent 70%),
+    linear-gradient(180deg,
+      rgba(8, 8, 12, 0.3) 0%,
+      rgba(8, 8, 12, 0.08) 40%,
+      rgba(8, 8, 12, 0.35) 100%);
+}

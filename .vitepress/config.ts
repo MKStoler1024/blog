@@ -121,6 +121,8 @@ const bilibiliVideo = (state: any, startLine: number, endLine: number, silent: b
 export interface ThemeConfig {
   name?: string,
   cover?: string,
+  bannerCover?: string,
+  bannerDarkCover?: string,
   hello?: string,
   motto?: string | string[],
 }
@@ -200,6 +202,9 @@ export default defineConfigWithTheme<ThemeConfig>({
       '博观而约取，厚积而薄发。',
     ],
     hello: 'MKStoler1024\'s Blog',
+    // 文章默认头图继续使用原来的随机图片；首页 Banner 单独使用昼/夜两张水彩图
     cover: 'https://bing.biturl.top/?resolution=1920&format=image&index=0&mkt=zh-CN',
+    bannerCover: '/banner.webp',
+    bannerDarkCover: '/banner-night.webp',
   }
 })
