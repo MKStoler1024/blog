@@ -3,7 +3,11 @@ import path from 'node:path'
 import { Feed } from 'feed'
 import postsData from './posts.data.mjs'
 import { resolveSiteData } from 'vitepress'
-const url = `https://blog.vuejs.org`
+// 站点线上地址，不带结尾斜杠。
+// RSS 里的 id / link / 图片必须是绝对地址，而构建时 VitePress 不知道自己的域名，
+// 所以只能在这里声明；换域名或临时指向预览站时改这一行，或用 SITE_URL 覆盖。
+const siteUrl = (process.env.SITE_URL || 'https://blog.mkstoler.tech').replace(/\/+$/, '')
+const absoluteUrl = path => `${siteUrl}/${String(path).replace(/^\/+/, '')}`
 
 genFeed()
 
@@ -23,11 +27,11 @@ async function genFeed() {
   const feed = new Feed({
     title: siteData.title,
     description: siteData.description,
-    id: url,
-    link: url,
+    id: absoluteUrl('/'),
+    link: absoluteUrl('/'),
     language: siteData.lang,
-    image: 'https://vuejs.org/images/logo.png',
-    favicon: `${url}/favicon.ico`,
+    image: absoluteUrl('/25032801.png'),
+    favicon: absoluteUrl('/favicon.ico'),
     copyright: siteData.themeConfig.name || '-',
   })
 
@@ -39,8 +43,8 @@ async function genFeed() {
 
     feed.addItem({
       title: post.title,
-      id: `${url}${post.href}`,
-      link: `${url}${post.href}`,
+      id: absoluteUrl(post.href),
+      link: absoluteUrl(post.href),
       description: post.excerpt,
       content: removePageControls(content ? content[1] : ''),
       author: [
