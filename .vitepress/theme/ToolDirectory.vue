@@ -131,10 +131,13 @@ const visibleCount = computed(() => visibleSections.value.reduce((total, section
     flex: 1;
     align-items: center;
     gap: .6rem;
-    min-height: 44px;
+    /* 与右侧分类选择器同高（都 44px）：用固定高度而不是 min-height + 上下内边距，
+       否则输入框会被行高撑高两三像素，两个控件并排时肉眼可见不齐 */
+    height: 44px;
+    box-sizing: border-box;
     border: 1px solid var(--color-border);
     border-radius: 6px;
-    padding: .65rem .9rem;
+    padding: 0 .9rem;
     background: var(--color-surface);
     transition: border-color .2s ease, box-shadow .2s ease;
 }
