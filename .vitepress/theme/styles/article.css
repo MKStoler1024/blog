@@ -29,6 +29,18 @@
   line-height: 1.9;
 }
 
+/* 代码块自己横向滚动。不加这一条，长命令行会把布局视口撑宽，
+   而顶栏是 position: fixed（宽度跟随布局视口），在手机上右半边会被推出屏幕；
+   行内代码则允许任意处断行，避免一长串地址（邮箱、路径）撑破段落 */
+.article-detail .vp-doc pre {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.article-detail .vp-doc :not(pre) > code {
+  overflow-wrap: anywhere;
+}
+
 .vp-doc h1,
 .vp-doc h2,
 .vp-doc h3,
