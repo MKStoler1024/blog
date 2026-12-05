@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from 'vue'
 
-type Tool = { name: string, description?: string, url: string | null, productUrl?: string, archived?: boolean, featured?: boolean }
+type Tool = { name: string, description?: string, url: string | null, productUrl?: string, downloadUrl?: string, demoUrl?: string, archived?: boolean, featured?: boolean }
 type Section = { name: string, tools: Tool[] }
 
 const query = ref('')
@@ -90,8 +90,12 @@ const visibleCount = computed(() => visibleSections.value.reduce((total, section
                                         <strong>{{ tool.name }}</strong><span>{{ tool.description || '暂无地址' }}</span>
                                     </button>
                                     <span class="tool-side">
-                                        <a v-if="tool.productUrl" class="project-link" :href="tool.productUrl" target="_blank"
-                                            rel="noreferrer" title="项目地址">项目地址</a>
+                                        <a v-if="tool.productUrl" class="side-link is-project" :href="tool.productUrl"
+                                            target="_blank" rel="noreferrer" title="项目地址：源码仓库或项目主页">项目</a>
+                                        <a v-if="tool.demoUrl" class="side-link is-demo" :href="tool.demoUrl" target="_blank"
+                                            rel="noreferrer" title="在线体验：网页版或在线服务">在线</a>
+                                        <a v-if="tool.downloadUrl" class="side-link is-download" :href="tool.downloadUrl"
+                                            target="_blank" rel="noreferrer" title="下载地址：安装包或网盘">下载</a>
                                         <span v-if="tool.archived" class="status">已归档</span>
                                         <span v-else-if="!tool.url" class="status">暂无地址</span>
                                         <span v-else class="arrow" aria-hidden="true">↗</span>
@@ -188,7 +192,7 @@ const visibleCount = computed(() => visibleSections.value.reduce((total, section
 
 .category-filter select:focus-visible,
 .tool-card .tool-copy:focus-visible,
-.project-link:focus-visible {
+.side-link:focus-visible {
     outline: 3px solid color-mix(in srgb, var(--color-accent) 28%, transparent);
     outline-offset: 2px;
 }
@@ -296,29 +300,44 @@ const visibleCount = computed(() => visibleSections.value.reduce((total, section
     display: flex;
     flex: 0 0 auto;
     align-items: center;
-    gap: .5rem;
-    /* 装饰性元素不拦截点击，让点击落到整卡热区上；仅「项目地址」例外 */
+    gap: .35rem;
+    /* 装饰性元素不拦截点击，让点击落到整卡热区上；仅下方的地址按钮例外 */
     pointer-events: none;
 }
 
-.project-link {
+/* 卡片右下角的三种地址入口：项目（仓库/主页）、在线（网页版/在线服务）、下载（安装包或网盘）。
+   三者样式同族、只用色彩区分，避免卡片本身被按钮挤得过宽 */
+.side-link {
     display: inline-flex;
     align-items: center;
     pointer-events: auto;
     border: 1px solid var(--color-border);
     border-radius: 4px;
-    padding: .15rem .45rem;
+    padding: .15rem .4rem;
     color: var(--color-gray);
     background: transparent;
-    font-size: .7rem;
+    font-size: .68rem;
     text-decoration: none;
     white-space: nowrap;
     transition: border-color .2s ease, color .2s ease;
 }
 
-.project-link:hover {
+.side-link:hover {
     border-color: color-mix(in srgb, var(--color-accent) 45%, transparent);
     color: var(--color-accent-strong);
+}
+
+.side-link.is-project:hover {
+    border-color: color-mix(in srgb, var(--color-accent) 45%, transparent);
+}
+
+.side-link.is-demo:hover {
+    border-color: color-mix(in srgb, var(--color-featured) 55%, var(--color-border));
+}
+
+.side-link.is-download:hover {
+    border-color: color-mix(in srgb, var(--color-border) 40%, var(--color-gray));
+    color: var(--color-text);
 }
 
 .arrow {
