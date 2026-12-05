@@ -1,7 +1,7 @@
 {
   "author": {
     "name": "MKStoler1024",
-    "avatar": "",
+    "avatar": "/avatar.png",
     "bio": "<p>一个正在学习 C# 的人机，擅长处理各种文档站，还总是惦记着那个 ExamSchedule。</p><p>本站基于 VitePress 构建，记录学习、折腾与生活日常。</p>",
     "links": [
       { "icon": "fa-brands fa-github", "text": "GitHub", "url": "https://github.com/mkstoler1024" },
