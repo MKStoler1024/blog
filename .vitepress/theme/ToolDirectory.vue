@@ -60,14 +60,15 @@ const visibleCount = computed(() => visibleSections.value.reduce((total, section
             <div class="directory-toolbar">
                 <label class="search-box"><i class="fa fa-search" aria-hidden="true"></i><input v-model="query" type="search"
                         placeholder="搜索软件名称或用途" aria-label="搜索工具" /></label>
+                <div class="category-filter">
+                    <i class="fa fa-filter filter-icon" aria-hidden="true"></i>
+                    <select v-model="activeSection" aria-label="按分类筛选工具">
+                        <option v-for="name in sectionNames" :key="name" :value="name">{{ name }}</option>
+                    </select>
+                    <i class="fa fa-chevron-down filter-arrow" aria-hidden="true"></i>
+                </div>
                 <span class="result-count">{{ visibleCount }} / {{ totalCount }} 项</span>
             </div>
-            <label class="category-filter">
-                <span>分类</span>
-                <select v-model="activeSection" aria-label="按分类筛选工具">
-                    <option v-for="name in sectionNames" :key="name" :value="name">{{ name }}</option>
-                </select>
-            </label>
             <div v-if="visibleSections.length" class="directory-sections" :key="activeSection">
                 <section v-for="section in visibleSections" :key="section.name" class="directory-section">
                     <h2>{{ section.name }} <small>{{ section.tools.length }}</small></h2>
@@ -119,8 +120,9 @@ const visibleCount = computed(() => visibleSections.value.reduce((total, section
 
 .directory-toolbar {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 1rem;
+    gap: .65rem;
     margin-bottom: 1rem;
 }
 
@@ -168,26 +170,67 @@ const visibleCount = computed(() => visibleSections.value.reduce((total, section
     font-size: .85rem;
 }
 
+/* 分类筛选：与搜索框同族的圆角选择器，左侧图标、右侧箭头，
+   原生 select 隐去外观后铺满控件，这样选项文字多长都不会把旁边的标签挤扁 */
 .category-filter {
-    display: flex;
+    position: relative;
+    display: inline-flex;
     align-items: center;
-    gap: .65rem;
-    margin-bottom: 1.75rem;
+    flex: 0 0 auto;
+    min-height: 44px;
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+    padding: 0 2rem 0 .8rem;
+    background: var(--color-surface);
     color: var(--color-gray);
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.category-filter:hover {
+    border-color: color-mix(in srgb, var(--color-accent) 35%, var(--color-border));
+}
+
+.category-filter:focus-within {
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 2px color-mix(in srgb, var(--color-accent) 14%, transparent);
+}
+
+.category-filter .filter-icon {
+    margin-right: .5rem;
+    color: var(--color-accent);
     font-size: .85rem;
+    pointer-events: none;
+}
+
+.category-filter .filter-arrow {
+    position: absolute;
+    right: .75rem;
+    color: var(--color-gray);
+    font-size: .75rem;
+    pointer-events: none;
 }
 
 .category-filter select {
-    width: min(100%, 360px);
-    min-width: 0;
-    border: 1px solid var(--color-border);
-    border-radius: 5px;
-    padding: .55rem .7rem;
+    max-width: 12.5rem;
+    border: 0;
+    padding: 0;
+    background: transparent;
+    color: var(--color-text);
+    font: inherit;
+    font-size: .85rem;
+    text-overflow: ellipsis;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+.category-filter select:focus {
+    outline: none;
+}
+
+.category-filter select option {
     background: var(--color-surface);
     color: var(--color-text);
-    cursor: pointer;
-    font: inherit;
-    transition: border-color .2s ease, box-shadow .2s ease;
 }
 
 .category-filter select:focus-visible,
@@ -223,10 +266,12 @@ const visibleCount = computed(() => visibleSections.value.reduce((total, section
     font-weight: normal;
 }
 
+/* 瀑布流：列数用 column-count 控制，不写死列宽——
+   固定列宽在窄屏/高 DPI 下很容易算出「只够一列」或「挤成三列」，
+   列数配合断点才是可预期的；卡片高度仍随名称/描述行数自然参差 */
 .tool-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-    gap: .65rem;
+    column-count: 2;
+    column-gap: .65rem;
 }
 
 .tool-card {
@@ -241,6 +286,9 @@ const visibleCount = computed(() => visibleSections.value.reduce((total, section
     padding: .8rem;
     background: var(--color-surface);
     color: inherit;
+    /* 多列布局里卡片必须整块移动，否则会被拦腰截断到下一列 */
+    break-inside: avoid;
+    margin-bottom: .65rem;
     /* 建立层叠上下文，让 .tool-hit 热区正好落在卡片背景之上、正文之下
        （正文仍可拖选，留白处点击也能触发跳转） */
     isolation: isolate;
@@ -281,9 +329,11 @@ const visibleCount = computed(() => visibleSections.value.reduce((total, section
 }
 
 .tool-copy strong {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    overflow-wrap: anywhere;
+    -webkit-box-orient: vertical;
     overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
     color: var(--color-text);
     font-size: .96rem;
 }
@@ -504,22 +554,63 @@ const visibleCount = computed(() => visibleSections.value.reduce((total, section
 }
 
 @media (max-width: 640px) {
+    /* 手机上让工具区贴到屏幕两侧（抵消正文 20px 内边距），
+       两列各得约 160px；否则每列只有 141px，长驼峰名只能被掰成两行 */
+    .tool-directory {
+        margin-inline: -20px;
+    }
+
+    /* 手机上：搜索框独占一行，分类选择器与计数并排第二行。
+       不再给「分类」留文字标签，所以高 DPI / 极窄屏下也不会被挤成两行 */
     .directory-toolbar {
         align-items: stretch;
-        flex-direction: column;
-        gap: .55rem;
+        gap: .5rem;
+    }
+
+    .search-box {
+        flex: 1 1 100%;
+    }
+
+    .category-filter {
+        flex: 1 1 auto;
+        min-width: 0;
+    }
+
+    .category-filter select {
+        width: 100%;
+        max-width: none;
     }
 
     .result-count {
-        align-self: flex-end;
+        align-self: center;
+        margin-left: auto;
     }
 
     .tool-grid {
-        grid-template-columns: 1fr;
+        column-gap: .5rem;
     }
 
     .tool-card {
         flex-wrap: wrap;
+        gap: .3rem;
+        margin-bottom: .5rem;
+        padding: .5rem .55rem;
+    }
+
+    /* 文字占满整行，地址入口落到卡片底部一行 */
+    .tool-copy {
+        flex: 1 1 100%;
+    }
+
+    .tool-side {
+        flex: 1 1 100%;
+        justify-content: flex-start;
+        margin-top: .15rem;
+    }
+
+    .tool-side .arrow {
+        margin-left: auto;
+        font-size: 1rem;
     }
 
     /* 窄屏换行后 tool-copy 会占满整行，长名称可能伸到右上角彩带之下 */
@@ -538,7 +629,13 @@ const visibleCount = computed(() => visibleSections.value.reduce((total, section
     }
 
     .skeleton-grid {
-        grid-template-columns: 1fr;
+        display: block;
+        column-count: 2;
+        column-gap: .5rem;
+    }
+
+    .skeleton-card {
+        margin-bottom: .5rem;
     }
 
     .directory-section {
@@ -548,6 +645,24 @@ const visibleCount = computed(() => visibleSections.value.reduce((total, section
     .tool-copy strong,
     .tool-copy span {
         white-space: normal;
+    }
+
+    /* 两列时卡片只有 140px 左右：字号与字距收紧，让 AdvancedTimeIsland
+       这类长驼峰名尽量一行放下；放不下才断字（overflow-wrap 兜底），
+       绝不靠省略号把名称截掉 */
+    .tool-copy strong {
+        overflow-wrap: anywhere;
+        text-overflow: clip;
+        font-size: .84rem;
+        letter-spacing: -.01em;
+        line-height: 1.3;
+    }
+
+    /* 描述最多两行，既保证高度随内容变化，又不至于把卡片拉太长 */
+    .tool-copy span {
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
     }
 
     .status {
