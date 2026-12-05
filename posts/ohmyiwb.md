@@ -1882,3 +1882,648 @@ Class Widgets 2 是新一代的电子化课程表展示工具，基于比前代�
 https://www.bilibili.com/video/BV1PS8v6QE8a
 
 在上面观看西达布溜 2 宣传片
+
+---
+
+# 08/25 Vol.69 你可能是正版软件的受害者……
+
+由于你可能是正版软件的受害者，所以我将给你带来几个能够在 Windows、Linux、Android 上使用的能够显示「激活 ……」浮窗的 App （）
+
+## Android
+
+- 我从不知道哪里找到了一个神秘 APK： [网盘链接🔗](https://pan.huang1111.cn/s/YLkB4FA)
+  自定义程度很高说是
+- https://github.com/wyapx/activate_android GitHub 开源项目
+- [小众软件](https://www.appinn.com/win-activation-watermark-for-meizu-xiaomi-samsung) 我实在找不到原帖，各位自行阅读🤓
+
+## Windows
+
+- https://github.com/LaoLittle/activate_windows 又一个 GH 抽象项目
+
+## 跨桌面平台
+
+- https://github.com/MrGlockenspiel/activate-linux 并非只有 Linux，它可以在大部分桌面平台运行，包括 macOS
+
+
+---
+
+# 08/26 Vol.70 技巧 - 开学得到电脑控制权后该做什么
+
+> **免责声明** 本篇教程所讲述的内容皆基于您取得了班主任或其他大部分老师的信任的前提。若您擅自动用电脑遭到处分，本教程不承担任何责任。
+
+> 本期教程主要适用于 Windows。
+
+## Part 1. 整治该死的软件
+
+### 浏览器
+
+很明显，3\*0、\*狗、2\*\*5 这些软件虽然不是不能用，但是其设计（主要是性能）并非都适用于 IWB，并且广告、臃肿的功能也完全可以避免。
+
+为此，你需要一个类似 **Geek Uninstaller** 、 **HiBit Uninstaller** 这类的软件卸载器来彻底地卸载这些软件（之后卸载这类操作也可以用这些软件批量完成）。
+
+卸载完成后，你可以选用自带的 Microsoft Edge (Windows 10+, 这样还能避免烦人的微软设置默认浏览器广告)，或者 Ungoogled (Windows 10+, 相较 Chrome 去除了所有谷歌相关服务)、Firefox (Windows 10+, 支持 MV2 插件，但 Gecko 内核可能会有奇奇怪怪的问题)、Firefox ESR (Windows 8.1-, 旧系统兼容性强，现在还在持续支持) 这些浏览器。
+
+### 杀毒软件
+
+首先，如果电脑里有 360 原版和其它乱七八糟的杀毒软件，建议删除——360 原版有更好的平替，其他除火绒外的杀毒软件能力不强还全是广告，更多都是摆设。
+
+现在你可以按你校体质选择，如果经常有病毒侵染，建议使用 360 极速（如果有需求也许会出一版 360 优化指南，网上也有很多优质教程供你参考）；如果主要需求电脑其他方面的优化，如广告拦截、右键菜单优化、软件禁用等，建议使用火绒，还能让 Defender 闭嘴。
+
+当然你不怕的话完全不装或者使用 Defender 也完全没问题，不过我还是建议用工具让它闭嘴，这玩意该说不说真的很烦……
+
+> Btw: 如果你安装了 360 极速，根据 @Hello8693 之前的建议，还建议安装 VSCode / NodeJS 这类开发工具，用于重建用户画像，从而避免假 UAC、假打开方式广告。
+
+### 放映软件
+
+Office 和 WPS 优化版都可以，不建议使用 WPS 个人版。如何选择就看你个人抉择了，网络上也有很多优缺点比较供你参考。
+
+### 播放器
+
+Windows 自带的播放器在 Windows 10 1803 后就比较完善了，装一个 HEVC 扩展上去大多数时候也不会有问题。
+
+如果这台电脑之前安装了某些国产的播放软件，看你个人抉择是否保留：个人觉得像 QQ 影音还比较干净，不过那些口碑不太好的就没有必要了。
+
+如果要安装新的播放器，我以前会推荐 PotPlayer，但经过长时间使用发现 PotPlayer 体感其实并不好：启动时间满，对于 IWB 性能尤其，经常老师会点很多很多下，之后系统就极度卡顿，要等峰值过去艰难的把多出来的窗口关掉才能正常播放。论坛有人推荐了 Screenbox，我目前并未试用过，如果你用过了可以分享体验；VLC 其实也不是不行，就是 UI 可能有点简陋。
+
+还需要说明的是，如果这台电脑上有\*酷、爱\*艺等流媒体软件，这些软件很可能会抢占默认播放器，又卡又不好用。如果你不用它们也没有登录的账号建议删除。
+
+## Part 2. 处理遗产
+
+如果上一届没有处理它们的遗产，那么你可能会发现包括但不限于没退出登录的浏览器账号、课件、不认识的人的照片、神秘软件甚至是游戏等。我们建议你与老师沟通，确认是否要保留；或者自己挑出那些 *有价值* 的东西然后尽数删除以留出足够的磁盘空间。
+
+如果上一届留下了交接指南，那就请遵从这个指南设置电脑，毕竟上一届掌握的信息肯定比你初来乍到掌握的多。不过有些太离谱的指示也没有必要遵循， ~~毕竟对面可能只是在串~~ 。
+
+## Part 3. 自定义电脑
+
+完成上述步骤后就可以进行自定义了，比如安装、配置你心仪的智教软件、更换壁纸等。不过我仍旧建议你和老师做好沟通，别被紫菜就行——毕竟电教是服务于老师而不是自己的。
+
+如果要找智教软件，可以到 [AIWB](https://aiwb.smart-teach.cn/) 等网站寻找；如果你有相关经验手搓一个或使唤 AI 也行。
+
+## 结语
+
+~~为什么这篇文章这么头重脚轻~~ 本篇文章肯定有讲的不到位或没有涉及到的地方，希望各位指正。 ~~呜呜呜为什么要开学了啊~~
+
+
+---
+
+# 08/30 Vol.71 公告 - OMI 网站已升级！
+
+如你所见，现在访问 [OMI 官网](https://ohmyiwb.mm666.qzz.io/)，你将会看到一个船新的面孔，构建自 VitePress 与 Teek 主题，此外还要感谢 MKStoler 的大力智齿🌹
+
+以下还有一些更详细的更改与说明：
+- RSS 可以知道本篇 OMI 作者了！虽然 OMI 迄今为止的 3 个作者文风都有很大不同，但是有这个功能，自然是极好的。
+  如果你想写作，只需要像这篇文章的 Frontmatter 一样把 `author` 字段改成你的名字就好啦。
+- 更多变的主题。网页端外观大更新，使用了 Google Sans Flex / Noto Sans SC 作为主要无衬线字体；尚古明体（作为一种旧字型字体）作为阅读字体（如果你不喜欢这类字体想要更正常的 Noto Serif，请跟帖告诉我（））；Maple Mono NF CN 作为等宽字体。
+  同时主页的背景、Logo 等元素也用上了新设计，当然还有——
+  **OMI 紫！** 我当时没想到要直接命名，不过感谢 Q 群 @CoolMount 提出了这一名称：#6815CF！这是 OMI 新官网的主题色调。
+- 感谢 MKStoler 制作的卡片目录页！原来直接用主题的话 Daily 和 Thinklog 的目录页会十分眼瞎，MKStoler 制作了这一卡片页面让显示效果更加舒适，此外还有其他优化。
+- 新的错别字反馈方式！OMI 错别字是老传统了，如果你热衷于找错别字那你可 _找对地方了_ ，前往 [OMI GitHub 仓库 - Issues](https://github.com/MacroMeng/OhMyIWB/issues) 就能看到船新的 Typo Issue 模板。 ~~刷 GitHub 贡献的好方式！~~
+
+btw: ~~暑假你怎么死了啊 😭😭😭~~
+
+
+---
+
+# 08/31 Vol.72 公告 - 是为 OMI 写的全新主题呢~
+
+欢迎体验全新的OMI主题啊~这里是MKStoler1024。
+
+容我向您介绍今天为了OhMyIWB全新>!Vibe!<出来的主题，[Kratos for VitePress](https://github.com/MKStoler1024/kratos-vitepress)！
+
+<!-- more -->
+
+一款参考 [Kratos WordPress 主题](https://github.com/seatonjiang/kratos) 设计风格从零实现的 **VitePress 博客主题**。
+
+删繁就简，专注于用户的阅读体验。
+
+## 快速开始
+
+```bash
+# 安装依赖
+npm install
+
+# 本地开发
+npm run dev
+
+# 构建生产版本
+npm run build
+
+# 本地预览
+npm run preview
+```
+
+## 项目结构
+
+```text
+kratos-vitepress/
+├── docs/                          # 站点目录
+│   ├── .vitepress/
+│   │   ├── config.mjs             # 站点与主题配置
+│   │   └── theme/                 # 自定义主题
+│   │       ├── index.js           # 主题入口
+│   │       ├── Layout.vue         # 主布局
+│   │       ├── composables/       # 数据加载
+│   │       ├── components/        # 主题组件
+│   │       └── styles/            # 主题样式
+│   ├── public/                    # 静态资源
+│   ├── index.md                   # 首页（layout: home）
+│   ├── about.md                   # 关于页
+│   ├── 404.md                     # 404 页
+│   └── posts/                     # 文章目录（自动抓取）
+└── package.json
+```
+
+欢迎大家体验呢~
+
+
+---
+
+# 09/03 Vol.73 短报 - 一些 AI 慢报（）
+
+OhMyIWB 怎么更新了？不管了就这个了
+
+- **英伟达宣布收购 Hugging Face**
+  英伟达 CEO 黄仁勋宣布，公司将以 129.303 亿美元收购 AI 平台 Hugging Face。该交易预计于 2027 年上半年完成。Hugging Face 将继续保持开放属性，支持多云环境与多种加速器，服务全球超过 1800 万名开发者。
+
+- **Windows 11 更新引发个性化设置异常**
+  微软确认，Windows 11 8 月可选更新 KB5120998 导致非英语系统出现鼠标指针样式丢失与桌面壁纸变黑的问题。该问题源于配置加载阶段的代码变更，手动重新设置无效。微软计划在 9 月稳定版更新中提供修复方案。
+  > 每日巨硬承认部笑话 1/1
+
+- **咕噜咕噜、千问、World Labs 的新模型发布**
+  Google 于 9 月 2 日发布 Gemini 3.8 系列模型，包含专注软件工程的 Flash 版本与面向漏洞修补的 Flash Cyber 版本。阿里千问同步推出 Qwen3.8-Max-0902 版本，显著提升编程与复杂任务处理能力。World Labs 发布多模态世界模型 Atlas，支持像素级相机控制与 3D 场景重建。
+
+- **「没有 Token 的 CS 学生应该立即退学」**
+  2026 年秋季学期，南京大学计算机学院副教授蒋炎岩在新课《生成式软件工程》的开学第一课中，于课件首页用标红字体展示了“没有 Token 的 CS 学生应该立即退学”的观点。
+
+  该言论在技术圈与教育界引发广泛关注。外界普遍指出，这是一种夸张式的教学警示，并非真实的退学处罚规定。蒋炎岩将 Token 视为 AI 时代的实验耗材，认为其地位等同于化学系的试剂或物理系的器材。他强调计算机科学学生必须通过使用 Token 来实践 AI 工具，以此培养成本意识与解决真实问题的能力。
+
+  舆论对此呈现多元反馈。部分声音认为该表述极具冲击力，引发了关于高校计算机课程是否应要求学生承担 AI 使用成本的讨论。熟悉蒋炎岩教学风格的人士表示，其授课向来直言不讳，此举旨在打破传统学习惯性。许多技术从业者与学生对此表示认可，评价该观点犀利且切中时代需求，认为这有助于学生掌握前沿的 AI 工程能力。
+
+  > 你说得对但是我真的没有拖啃。
+
+> 本期 OMI 大部分由 AI 生成，由于我没时间。没事这周放假了给你们吃点好的）
+
+
+---
+
+# 09/19 Vol.74 NewApp Insights 新东西测评 - ClassTopLand 课额头
+
+> 这是 OMI Daily 的新栏目，专注于新出现的智慧教育软件测评，~~不管好还是坏~~。所有观点都仅为个人（*指作者）观点，请理性评价。
+
+## 软件简介
+
+**ClassTopLand**（中文直译 **课额头**），是发布于 BiliBili 上的课程表软件。
+
+https://www.bilibili.com/video/BV1WEYq6hEGC/
+
+> ClassTopLand 是一款轻量、简单的桌面课表软件，可在屏幕顶部显示当天课程和当前上课状态，并支持课表编辑、临时换课、日期倒计时。基于 C++与 Qt 6 开发，支持 Windows和Linux（部分版本）。*^✞原文如此*
+
+以下为视频评论区发言。
+
+[upl-image-preview uuid=29f88fe3-6e55-4a3e-aca5-d6f96d244d20 url=https://forum.smart-teach.cn/assets/files/2026-09-19/1789817225-360567-pixpin-2026-09-19-19-27-02.png alt={TEXT?}]
+
+## 下载与安装
+
+ClassTopBar 使用安装包形式进行分发，安装包大小约 41MB。安装完成后大小约有 96.7MB。 
+
+[upl-image-preview uuid=8dd8901d-0d31-4098-b48e-85321a43c418 url=https://forum.smart-teach.cn/assets/files/2026-09-19/1789817574-913823-pixpin-2026-09-19-19-32-51.png alt={TEXT?}]
+
+## 画廊
+
+以下展示了该软件的各类图片，可以观察到作者似乎试图模仿 Fluent Design 2 风格但貌似不怎么成功（x。
+
+[upl-image-preview uuid=a313e9fe-de89-4d76-a0b9-b1ea8912488d url=https://forum.smart-teach.cn/assets/files/2026-09-19/1789817927-226920-pixpin-2026-09-19-19-38-44.png alt={TEXT?}][upl-image-preview uuid=214d5606-7cc1-4e96-999d-55cf99db6324 url=https://forum.smart-teach.cn/assets/files/2026-09-19/1789817981-324630-pixpin-2026-09-19-19-39-39.png alt={TEXT?}][upl-image-preview uuid=649f6ff0-cf6d-4221-ac8d-1fd10a36c7d4 url=https://forum.smart-teach.cn/assets/files/2026-09-19/1789817998-593221-pixpin-2026-09-19-19-39-56.png alt={TEXT?}][upl-image-preview uuid=3db16954-d98a-4f57-87c8-7d49434c5a5f url=https://forum.smart-teach.cn/assets/files/2026-09-19/1789818029-385386-pixpin-2026-09-19-19-40-26.png alt={TEXT?}]
+
+## 基本配置
+
+ClassTopBar 将时间表与课表绑定到一起编辑，如果你是 ClassIsland 使用者可能会觉得这并不是特别方便——周一到周四的时间表大部分都一致，重复输入稍显繁琐。上面的截图也反映了没有重复时段检测的功能。
+
+它还提供了「附加课表」的功能，不过这个管理界面真是令人捉摸不透，选中的提示只有一个小灰条。没有选中，则会报错。
+[upl-image-preview uuid=fd515748-6458-42a5-ba9b-94d190812142 url=https://forum.smart-teach.cn/assets/files/2026-09-19/1789818239-701716-pixpin-2026-09-19-19-43-55.png alt={TEXT?}]
+
+需要注意的是，软件本体在关闭设置页面后才会使设置生效。但「倒计时」却需要重启；而启用后，「附加课表」「倒计时」在主界面上都没有显示。考虑到它还处于活跃开发阶段，功能未完善倒也还算合理。
+
+## 课表显示
+
+[upl-image-preview uuid=9139206c-55c8-45e7-9388-615fd68351a9 url=https://forum.smart-teach.cn/assets/files/2026-09-19/1789818315-405356-pixpin-2026-09-19-19-45-05.png alt={TEXT?}]
+> 上课提示。
+
+[upl-image-preview uuid=79528247-4bb9-479a-8288-406f9ea4ea04 url=https://forum.smart-teach.cn/assets/files/2026-09-19/1789818338-548322-pixpin-2026-09-19-19-45-33.png alt={TEXT?}]
+> 背景模糊和倒计时。
+
+## 总评
+
+这是一个初创课程表软件，虽然在 CI2 占大头、CW2 再占一点、再加上其他项目的情况下这个赛道已经接近饱和，软件整体部分仍较为完整，不过还是有许多不足需要改进的。
+
+`*IWB Software Rating Standard (IWB-SRS) 仍在构思中。完成设计后，将给出基本 IWB Software Rating 评级。`
+
+---
+
+> OMI Insights Vol.1 「课表软件大横评」将在不久后推出（*预计为国庆假期或更晚，视情况而定），敬请期待！
+
+
+---
+
+# 09/23 Vol.75 短报 - AI 在阿美莉卡有了新名字
+
+你说得对，但是特朗普已经要求美国政府未来都使用超级智能（Super Intelligence）这个新术语替代人工智能。
+
+特朗普此前在社交平台发文称要给 AI 换个名字，因为 Artificial 看起来「太假了」。结果没想到这小子真没开玩笑，现在 AI 已经变成了 SI，甚至川普还要求其他国家也跟着改名……
+
+
+---
+
+# 09/25 Vol.76 技巧 - 删除往日种种?! / 中秋快乐🥮
+
+> ~~往日种种，你不记得了吗——~~
+
+想必各位用大屏时肯定会换一些恒河意味的壁纸（不是错别字）。如果你不想让他人在「设置」中见到历史壁纸，可以这么干：（我们推荐换教室时也执行这个操作，我因为它看到了上届班级留下的阴间大头照……）
+
+1. 打开注册表编辑器（`regedit.exe`）。
+2. 定位到 `HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Wallpapers`。
+3. 删除 `BackgroundHistoryPathX`（`X` 对应数字），或将值设为 `-`。
+
+如果是锁屏背景，也可以删除，如下操作：
+
+1. 定位到 `C:\ProgramData\Microsoft\Windows\SystemData\S-1-5-...\ReadOnly`。
+2. 删除 `LockScreen_X` 文件夹。你可以打开文件夹确认里面的图片（可能需要提权）。
+
+将以上两个项目删除后，原位置会被替换为 Windows 默认图片。
+
+
+---
+
+# 09/28 Vol.77 短报 - Outlook 和 GitHub 真是一对苦命鸳鸯……
+
+GitHub 禁止新用户使用 Outlook 和 Hotmail 邮箱注册新账号。众所周知 Outlook 邮箱注册一直以来都十分简单，连手机号都不需要，只需要过一遍人机检测就能拿到一个邮箱。为了防止灰产滥用，GitHub 已经禁止了 Outlook 邮箱注册，已注册的账号（~~比如我~~）不受影响。
+
+
+---
+
+# 10/02 Vol.78 NewApp Insights 新东西测评 - pptmon
+
+## 软件简介
+
+pptmon 是由 @segf4ultk1nger 开发的「一个方便易用的PPT互操作SDK」。
+
+> 你只需要在你的程序内置一个Pptmon.Server.exe，然后按照参数启动，就能通过命名管道或HTTP服务器连接到pptmon。
+> 目前pptmon支持多实例同时识别和自动焦点检测。支持的识别引擎有：office（Microsoft Office PowerPoint），wps（WPS 演示），yozo（永中简报），hancom/fuxin（福昕Office，注意因为福昕Office是基于韩软Hancom Office换皮的，所以指定hancom可能会识别到fuxin，指定fuxin也可能会识别到hancom，后续会修复），impress（LibreOffice Impress）。
+
+由于课堂环境基本上不会使用除 Office 和 WPS 之外的软件，我们现在使用 Microsoft 365 和 WPS Office 个人版进行测试。本次测试使用它的 0.2.5.5 版本。
+
+## 界面与使用
+
+### Office
+
+[upl-image-preview uuid=a43045b0-b23e-40c9-8e3b-85d9d628a6d6 url=https://forum.smart-teach.cn/assets/files/2026-10-02/1790953029-849782-pixpin-2026-10-02-22-57-07.png alt={TEXT?}]
+> 主界面简洁易懂。
+
+这是 pptmon Client （用于调试）的界面：右上角是服务端控制，中心是可操控的连接，可以看到已开启的 Office 实例已经被识别出来了。
+[upl-image-preview uuid=c36a2109-84b8-43e2-8ed6-e83f3352930a url=https://forum.smart-teach.cn/assets/files/2026-10-02/1790953286-466982-pixpin-2026-10-02-23-00-36.gif alt={TEXT?}]
+> Office 使用示例。貌似跳转功能有些小问题？
+
+### WPS
+
+[upl-image-preview uuid=f38e9270-321e-4e44-af71-eb83203c5c62 url=https://forum.smart-teach.cn/assets/files/2026-10-02/1790953515-436968-pixpin-2026-10-02-23-05-09.png alt={TEXT?}]
+> 无需刷新就能自动识别实例启动 & 结束。
+
+[upl-image-preview uuid=166fdc47-58ee-4709-915d-dbc5d8f277e6 url=https://forum.smart-teach.cn/assets/files/2026-10-02/1790953601-388849-pixpin-2026-10-02-23-06-17.gif alt={TEXT?}]
+> WPS 也可以控制，不过跳转功能似乎还是不能生效。
+
+### 其他
+
+[upl-image-preview uuid=2887d199-52fc-4cb2-a5aa-1e26ce8d5724 url=https://forum.smart-teach.cn/assets/files/2026-10-02/1790953418-839218-pixpin-2026-10-02-23-03-02.png alt={TEXT?}]
+>  设置页面的部分。
+
+你也可以用自带的设置功能进行调试。
+
+[upl-image-preview uuid=bc98bb94-5ad8-49a0-b55e-9dd55d951121 url=https://forum.smart-teach.cn/assets/files/2026-10-02/1790953459-288852-pixpin-2026-10-02-23-04-16.png alt={TEXT?}]
+> 维护工具。
+
+pptmon 自带了许多工具。
+
+另外，Client 退出后并不会把打开的 Server 实例也退出，所以记得测试结束后停止 pptmon 服务。
+
+## 集成
+
+Client / 左上角菜单按钮选中 / 菜单栏帮助 / 查看自述文件中描述了详细的集成用法，只需要把 Pptmon.Server.exe 放入你的软件中即可。另外，此软件是**免费软件而非开源软件**，所以记得遵循 EULA（软件附带）。[upl-image-preview uuid=83ba53fe-4ca7-4c46-b233-5abb3ad2528c url=https://forum.smart-teach.cn/assets/files/2026-10-02/1790954532-957238-pixpin-2026-10-02-23-22-07.png alt={TEXT?}]
+> 帮助截图。
+
+由于时间原因，OMI 暂不测试它的服务端调用。
+
+## 结语
+
+总的来说 pptmon 是一款全能的 Office 互通软件，虽然它仍处于测试版，某些功能可用性也不稳定，不过等正式版做出来后还是可以期待的。
+
+附上 pptmon 官网与讨论帖：
+
+https://sfkgr.me/a/pptmon
+https://forum.smart-teach.cn/d/3033
+
+
+---
+
+# 10/12 Vol.79 技能 - 使用 Manim 创建数学演示视频
+
+> OMI 居然间隔了 10 天更新……草……大概没几天我会在我[个人博客](https://mm666.qzz.io)出个自己近况的说明罢，总之比较 Down 就是了 `:/`
+
+**[Manim](https://www.manim.community/) 是一个用于创作数学动画的 Python 库。**你可能在 B 站上许多 Up 主的视频里见过这种视频风格，流畅美观的公式/文本显隐、直观的数学可视化过程……这些都是 Manim 的功劳。
+
+目前 Manim 最通用的版本是 Manim Community Edition，也就是上面所给到的超链接。
+
+Manim 支持 Typst 和 LaTeX 的公式渲染，当然你先要在对应的系统上预先安装好这些软件。比如对于 Windows，MikTex 就是很好的 LaTeX 发行版选择。
+
+> Manim 的公式渲染默认用的似乎是 pdflatex 库，对中文支持堪忧。你可以通过更改配置改到支持更好的 xelatex 渲染器。
+
+Manim 推荐使用 uv 作为环境管理，关于 uv OMI 之前已经介绍过，不再赘述；你只需要新建一个 uv 虚拟环境，再像平常一样使用 `uv add manim` 就可以开始使用 Manim 了。
+
+现在你可以通过这条命令初始化 Manim 项目（包含所有 Manim 所需文件）：
+
+```bash
+uv run manim init project my-project --default
+```
+
+（将 my-project 替换成你项目的名称。）
+
+要渲染 Manim 脚本到视频，使用：
+
+```bash
+uv manim -pql main.py CreateCircle
+```
+
+替换 main.py 到你的脚本名称，CreateCircle 到你的 Scene 子类即可。
+
+Manim 会把输出放在 media 目录下。这有一些常用的命令行参数供你参考：
+
+- `p` 渲染完成后播放
+- `q[X]` 控制质量，比如 `[X]` = `l` 即为 480p15fps，`h` 为 1080p60fps。
+
+你可以去 Manim [官方文档库](https://docs.manim.community)查看更多信息。
+
+> 没错我为了我们[数据删除]老师让我做的讲题大赛视频（本来不想做的）包了一盘饺子，去 https://github.com/MacroMeng/Jiangti26Q3 就可以看到这坨 Space Bunny + 大肥鱼联合产出的 Vibe Shit。
+
+
+---
+
+# 10/20 Vol.80 快照 - 国内 JE 国际版下载或将暂不可用
+
+**今日截至发稿约 5h 前，PCL 官方版的 Minecraft 核心（或称实例）下载渠道已不可用。旧版本 PCL 似乎仍然可用。** HMCL 主要维护者也称可能会移除 HMCL 的 MC 下载功能；其他启动器暂未有官方公告。
+
+若你目前想要下载 Minecraft，你可以使用 BakaXL 4 测试版、PCL CE 等启动器。或者，你也可以使用国外的 Prism Launcher 等启动器；官方启动器亦可。Fabric、[Neo]Forge 加载器、CurseForge、Modrinth 平台暂未受影响；国内 BMCL API 下载源貌似仍然可用，大概只是启动器层面的封禁。（需要确认）
+
+[AWARNING] 千万不要下载来路不明的 exe 文件！它们可能包含病毒与木马。请始终从各个启动器官方下载渠道下载启动器。 [/AWARNING]
+
+目前比较广泛的来源是，某位家长看见小孩在玩含有 [数据删除] 的 Minecraft 游戏，遂将其举报，不知怎么也一同举报了启动器造成了功能的禁用。目前此功能恢复时间暂未有明确说明。
+
+>!依旧 GZX 绞尽脑汁不如 CNP 灵机一动，依旧大棒向开发者头上挥来!<
+
+
+---
+
+# 10/21 Vol.81 快照 - PHP 曝双重严重漏洞；Node.js 曝安全漏洞
+
+Node.js 与 PHP 项目同日发布安全更新，修复多个高危漏洞，并敦促用户尽快升级。
+
+Node.js 修复了 Brotli 解码器越界写入等多个高危漏洞，其中 Brotli 缺陷可导致远程代码执行；TLS 证书验证绕过问题也影响多个发布线。修复版本为 Node.js 22.23.4、24.22.1 和 26.12.1。
+
+PHP 修复两个 CVSS 9.2 的未认证远程代码执行漏洞（CVE-2026-109618、CVE-2026-109619），影响 PHP-FPM、Apache mod_php、php-cgi 等运行模式。修复版本为 PHP 8.5.12、8.4.27、8.3.36 和 8.2.35。PHP 官方表示，更新是唯一安全的选择。
+
+两起事件均涉及运行时层缺陷，建议相关用户尽快核对版本并完成升级。
+
+---
+
+本篇 OMI 使用了 AI 完成信息总结。
+
+
+---
+
+# 10/22 Vol.82 10/21 网安事件合集
+
+真的太恐怖了，我大概不会忘了这一天吧。
+
+以下内容由 AI 整理总结。
+
+---
+
+2026 年 10 月 20 日至 21 日，安全社区在 48 小时内经历了一轮密集的漏洞披露。两端是普通用户和运维团队最直接面对的攻击面：**Chrome 修复了一个可导致沙箱逃逸的漏洞**，**GitLab 则紧急修补了一个 CVSS 满分 10.0 的未认证远程代码执行漏洞**。与此同时，PHP、Perl、Java、Node.js、Ruby、Python 生态同步释出安全更新，部分缺陷的修复窗口极短，甚至不存在完整的缓解措施。
+
+### Chrome：沙箱逃逸，恶意网页即可触发
+
+Chrome 桌面稳定版 **156.0.8078.48** 修复了 **CVE-2026-113328**，该漏洞位于 Privacy 组件，属于输入验证不当。攻击者通过诱导用户访问特制 HTML 页面，即可在浏览器沙箱之外执行任意代码，CVSS 评分 **9.6**，攻击向量为网络、无需权限、但需用户交互。Windows 与 macOS 用户应确认版本不低于 **156.0.8078.47**，Linux 用户同理；地址栏输入 `chrome://settings/help` 即可触发更新检查。
+
+### GitLab：CVSS 10.0，影响十二年版本跨度
+
+**CVE-2026-110264** 是 GitLab 在九天内修补的第二个 CVSS 10.0 未认证 RCE 漏洞。根源是正则表达式编译器中的**整数溢出**，攻击者无需任何凭据即可在自托管 GitLab 实例上执行任意代码。脆弱组件自 **7.0 版本（2014 年）** 起就存在于代码库中，因此该漏洞实质上波及**所有未修补的自托管实例**，时间跨度约十二年。修复已同步回移至七个分支：**18.11.13、19.0.10、19.1.9、19.2.9、19.3.6、19.4.3、19.5.1**。互联网扫描显示约 **60,000 个**自托管 GitLab 实例暴露在线，面向公网的部署应视为最高优先级。
+
+### 语言运行时与工具链：多项高危，修复窗口紧迫
+
+**PHP** 发布了 **8.5.12、8.4.27、8.3.36、8.2.35**，修复 **CVE-2026-109618** 与 **CVE-2026-109619** 两个 CVSS v4.0 **9.2** 的未认证远程代码执行漏洞，官方明确表示“更新是唯一安全的选择”。受影响范围覆盖 PHP-FPM、mod_php、php-cgi 等所有处理 Web 请求的运行模式。
+
+**Node.js** 修复了 Brotli 解码器越界写入（**CVE-2026-111497**，高危），可导致 RCE，影响 26.x、24.x、22.x 全系列，修复版本为 **26.12.1、24.22.1、22.23.4**。
+
+**Java** 方面，Oracle 十月 CPU 包含 **55 个补丁**，其中 **49 个可远程未认证利用**；**CVE-2026-91410** 为 Libraries 组件的部分拒绝服务，修复版本覆盖 **8u503、11.0.32.1、17.0.20.1、21.0.12.1、25.0.4.1** 等。Azul 同期针对 OpenJDK 更新披露了 **53 个漏洞**，为十余年来最高数量。
+
+**Python** 生态中，**CVE-2026-113723** 影响 `virtualenv` **21.14.9 之前**版本：攻击者若能影响传给 `virtualenv` 的 prompt 文本，该文本会在 bash 激活提示符中未经充分转义地嵌入 `PS1` 赋值，用户激活环境时触发**任意 shell 命令执行**。修复版本为 **21.14.9**。
+
+**Perl** 的 `XS::Parse::Keyword` 模块存在输入处理缺陷，可被特制输入触发**拒绝服务**，Ubuntu 已发布 **USN-8940-1** 修复。**Ruby** 侧，`resolv` gem 的 **CVE-2026-80212** 允许通过恶意 DNS 响应导致内存不受控增长，`net-imap` 的 **CVE-2026-42246** 存在中间人攻击风险。
+
+### 排查与处置方案
+
+**第一优先级：浏览器与代码托管平台。** Chrome 用户立即通过 `chrome://settings/help` 更新并重启；自托管 GitLab 实例按所在分支升级至上述七个修复版本之一，面向公网的实例应在完成升级前限制访问来源。
+
+**第二优先级：PHP 与 Node.js。** PHP 所有对外提供 Web 服务的部署应升级至对应分支的最新修复版本；Node.js 用户执行 `node -v` 核对发布线，升级至 26.12.1 / 24.22.1 / 22.23.4。
+
+**第三优先级：Python 工具链与 Java。** 执行 `pip show virtualenv`，低于 **21.14.9** 即受影响，执行 `pip install --upgrade virtualenv`；Java 环境对照 Oracle CPU 修复版本清单更新 JDK，重点覆盖对外暴露的 Web 服务所依赖的运行时。
+
+**第四优先级：Perl 与 Ruby 依赖审计。** Ubuntu 用户应用 USN-8940-1；Ruby 项目检查 `Gemfile.lock` 中 `resolv` 与 `net-imap` 的版本，更新至包含修复的发布线。
+
+浏览器沙箱逃逸与 GitLab 满分 RCE 的组合意味着：**一个经过认证的 GitLab 用户会话（甚至无需认证）和一个恶意网页，都可能成为攻击链的起点**。在完成上述更新之前，避免点击来源不明的链接、限制自托管 GitLab 的公网暴露面，是成本最低的临时防线。
+
+
+---
+
+# 10/24 Vol.83 10/24 快照 - PCL 又遭重创？
+
+据龙腾猫跃本人 B 站账号动态描述 
+PCL 于 10 月 22 号遭遇了大规模的 DDoS 攻击 
+攻击期间每分钟收到 1.54 亿次的 HTTPS 请求，共 21 亿次。超过 1 万个 IPv4 地址参与了攻击，造成了超过600万元的直接损失，且由于 CDN 被腾讯云禁用，相关服务暂时无法恢复，开发者正在准备报警，并表示如有攻击者线索请加 QQ ：1043137532 反馈（需再验证信息标明理由）。
+
+自上次 OMI 报道的 PCL 下载被封之后，相关事态愈演愈烈，甚至有人在相关视频评论区对相关举报家长使用了盒武器 
+据部分来源描述，此事件本与 PCL 没有关系，起因是某家长发现自家小孩往付费 MC 服务器里充钱，向服主讨要退款无果后，遂胡乱举报，殃及到了 PCL 
+此次 DDoS 事件之后，有部分人不禁开始怀疑这是不是针对 PCL 等一众第三方启动器的阴谋，相关话题也被进一步点燃
+
+作为一个入坑就经历 MCBBS 关站事件的人，真心不希望国内的国际版 MC 社区受到进一步重创，在此愿国内核心下载早日恢复
+
+
+---
+
+# 10/27 Vol.84 10/27 快照 - Arena 可免费试用 GPT-Image 2.5
+
+今日凌晨，Arena 向作者发送了一封邮件，内容是：
+
+> Arena Website
+​> 
+> One week left with GPT Image 2.5
+> 
+> 
+> You have one week left to try GPT Image 2.5 for free on Arena.
+> 
+> Create something new, edit an image, or push the model with a more challenging prompt while you still have access.
+> 
+> Just open Direct Mode and select it from the model dropdown.
+> 
+> Start creating with GPT Image 2.5
+> Free access ends November 2 at 8am PT.
+> 
+> Best,
+> Arena Team
+
+没错！在 Arena（需要国际互联网连接）上，你可以在这一周内免费试用 GPT Image 2.5。
+
+> **GPT Image 2.5** 是什么？
+> 
+> 它是 OpenAI 推出的最新生图模型（~~还用你说？~~），继承了上一代的优良表现（~~Nano Banana 在哪悠哉呢~~），有 Sunburst（效果优先）和 Flare（速度优先）两个版本。经我们测试，Arena 上线的是 Sunbrust 版本，但是未给出其思考等级。
+> 什么，你说图像模型哪来的思考等级？是的，GPT 其实很早就支持画图前先搜集和理解你给出的信息，使图像质量更上一层楼。
+
+我们（~~也许~~）稍后会展示一张它生成的图片（~~可能会鸽~~）。
+
+你可以在 Arena.ai 上测试它。（需要国际互联网连接）
+
+
+---
+
+# 10/31 Vol.85 破冰点麻烦？试试这个——IceMelt
+
+想必各位电教委在拿到一台新的 iwb 的掌控权之后第一件事情就是干掉冰点吧
+
+但是各家冰点破解方法各不相同，如果全学校同另外一个还好，但是如果一个学校用不同的冰点（比如我校），那就很折磨了
+
+但今天介绍的 IceMelt 却可以做到冰点一剑破   
+
+就让我们来介绍一下吧（） 
+### ⚠️⚠️⚠️任何破解冰点的方法都有风险，如破解冰点后出现问题并造成严重后果的后果自负，请在操作前认真阅读仓库readme以防止出现意料之外的情况
+
+## 软件相关介绍 
+IceMelt 的原理就是用 KDU 与 WinDisk 破防各类冰点 / 还原软件 
+具体原理可前往 [IceMelt官方仓库的readme](https://github.com/chenjintang-shrimp/IceMelt/) 查看 
+支持 Windows 7-11，可以暴力删除 Powershadow ， Deepfreeze 和希沃管家的冰点相关服务
+这里提供一下 ghproxy 的加速下载链接（1.2.0）： 
+[图形界面](https://gh-proxy.org/https://github.com/chenjintang-shrimp/IceMelt/releases/download/v1.2.0/IceMelt-GUI-v1.2.0-gui.zip) 
+[命令行](https://gh-proxy.org/https://github.com/chenjintang-shrimp/IceMelt/releases/download/v1.2.0/IceMelt-v1.2.0-cli.zip) 
+### ⚠️二次警告：请在使用前详细阅读仓库readme相关内容
+
+---
+
+## 食用方法（极速版） 
+### ⚠️最后一次警告：请在使用前详细阅读仓库readme相关内容，不要认为看了下面的使用方法你就不需要去读readme了 
+
+(本文章只示范图形界面用法) 
+1. 打开主程序
+
+2. 依情况选择先跑预演或者直接执行melt
+
+3. 执行melt之后确认无误后按提示输入文字已执行写盘操作
+
+4. 重启即可
+
+**如有问题请自行前往仓库readme查看是否有解决方法**
+
+## 小结 
+不知道写啥了，就这样吧（） 
+感觉今天这期好水啊（（（
+
+
+---
+
+# 11/01 Vol.86 这个插件全面提升了 DS 网页版使用体验
+
+Better DeepSeek 是一个面向 DeepSeek Chat 网页端的开源浏览器扩展。它为 DS 网页版添加了许多**原本应提供**的功能，比如像 GPT 一样的图标生成渲染等等。
+
+https://github.com/EdgeTypE/better-deepseek BDS 在 GitHub 上开源。
+
+## 功能
+
+**工具标签：对话里直接产出文件**
+
+Better DeepSeek 注入了一组扩展标签。在对话中触发这些标签，DeepSeek 的回复会变成可下载的产物，而不是一段需要手动复制粘贴的文本。支持的范围包括 PowerPoint（.pptx）、Excel（.xlsx）、Word（.docx），以及可以直接在对话中预览的 HTML。图表、可视化模拟和 MIDI 音频也能以标签形式生成。
+
+**持久记忆与角色、技能、项目**
+
+扩展会把对话中出现的偏好、技术栈和进行中的项目记录为记忆，在后续对话中继续生效。用户也可以创建角色、技能、项目，扩展会自动保存并激活，之后一键切换。
+
+**浏览器内代码执行**
+
+包括 Python 等在内的语言都可以在浏览器里直接运行。它也扩展了原有的代码框功能，使之可以下载文件。
+
+**语音模式**
+
+支持语音输入提示词和语音朗读回复，~~这下你可以和大肥鱼打电话了~~
+
+## 使用体验
+
+https://chat.deepseek.com/share/jdfb93ey784ce4956y
+
+如果你安装了 BDS，上面这条分享链接（大概）可以正常渲染：从中你就可以看出 BDS 的一些实用功能。
+
+DeepSeek 网页版功能一直都很缺乏，甚至连全局提示词也做不到；与之相比，Kimi、Qwen.ai 这些平台功能更加完善，但可惜的是并不能使用 DeepSeek 的网页版 API。
+
+BDS 弥补了这些缺点，它为 DS 提供了功能完善的壳子，虽然还是使用的提示词注入等方法，但效果确实很好！我使用 BDS 时间还没那么长，但至少它确实有用而不是像隔壁 Qwen 一样记忆系统感觉就像摆设（x
+
+## 下载方式
+
+你可以通过 Chrome 或 Firefox 的官方插件商店安装 BDS。如果你使用 Android，BDS 也提供了独立 APK 构建。
+
+https://chromewebstore.google.com/detail/better-deepseek/aabiopennjmopfippagcalmkdjlepdhh
+https://addons.mozilla.org/en/firefox/addon/better-deepseek/
+https://github.com/EdgeTypE/better-deepseek/releases/tag/latest
+
+
+---
+
+# 11/09 Vol.87 NewAppInsights - CyIME - Rime 是 Rime 了，但 Vibe 也 Vibe 了
+
+> **警告** 本文包含了大量个人情感与判断，请理性看待！
+
+大家晚上好。本来我不想在期中考试第一天晚上写 OMI 的。
+
+起因是这个 B 站视频所描述的输入法激起了我的兴趣：
+
+https://www.bilibili.com/video/BV1Z8xA6zEpD/
+
+我试用了它（详细评论可以前往 https://mm666.qzz.io/blog/CyIME-is-good-but-not 查看，CC-BY 4），结果是：好是好，但平衡性仍然是亟需解决的问题。于是我去它的 GitHub Repo 交了 2 个 Issue，#183 和 #202，您猜怎么着？它被完全地拒绝了，Comment 明晃晃地写着 *Generated by Claude Code*。
+
+Callback：「【CyIME】别再 vibe coding 输入法了｜我做了世界上最好的Android开源输入法  杀死比赛的那种」
+
+现在谁才是 Vibe 了输入法的那个人？我想大家心里都有数了，AI 风味过头的文案与敷衍的 GitHub 回复都很好的回答了这个问题。回复里写着「冻结功能」？一个新输入法这么快就不做 Feature 了？我看 CI 都一直在推 Android 适配也没见它封锁所有 Feature Request 啊。
+
+再回过头来看它 B 站视频简介：（原文如此）
+
+> 相信在座的各位最近看过不少vibe coding的输入法了
+>
+> 里面有大量我个人的偏好和执着, 不一定符合你口味, 符合我的就行. 我是个独断的人, 我认为有些功能就是没用的, 这个地方就应该这样, 那个地方就应该那样... 而正是这些独到的品味才能让我做出一套逻辑足够自洽的作品. 
+> 
+> 其中还有大量细节十分推荐各位尝试和对比, 欢迎锐评, 欢迎拉踩, 不服就来比划两下, 写好脚本做个实机演示, 用实际体验说话. 
+> 
+> ……
+>
+> 但我为什么敢说自己是世界上最好的, 那是因为竞争对手实在太垃圾了...你们赶紧来抄我的优秀设计, 抄好了对大家都有好处, 不过抄了记得挂GPLv3, 这是上游项目就强制的, 不过我也知道有些人喜欢用ai洗来洗去的，无所谓了, 只要能提高整个社会的效率, why not
+
+我并不是说这个输入法不好，我在我的博客里也明确表示了它确实是综合体验很好的输入法。但就它五十步笑百步这种行为来说，我就会决定卸载掉它用回我的 Fcitx5.Fx，说实话手感也没那么差。但它的实际体验真的好吗？诸位自己评判。
+
+别拿 AI 代替自己的脑子思考，不然智械危机了你会是第一个被取代的。
+
+
+---
+
+# 11/19 Vol.88 MS ToDo 半年后将停止服务
+
+> 信息来源 https://www.landian.news/archives/128614.html
+
+**Microsoft ToDo 将在 2027/6/30 停止服务。** ~~不是你停了服务我用什么啊……~~
+
+目前国内互通服务较好的 Todo 软件也就各家手机厂商做的任务清单 / 便签，对于支持跨平台的 Todo 软件也就 MS To Do 做的较好。
+
+然后微软砍刀部发力了，半年后将会停止 MS To Do 的服务。
+
+> 以防你不知道 MM 在做一个类 Todo / 类快速便签的 Flutter App。咕咕咕……
+
