@@ -149,6 +149,7 @@ onBeforeUnmount(() => {
   <nav class="k-nav" :class="navClass">
     <div class="container nav-inner">
       <a class="navbar-brand" :href="base" :aria-label="site.title" @click.prevent="go('')">
+        <img class="brand-logo" src="/logo.png" alt="" aria-hidden="true" />
         <span class="brand-name">{{ site.title }}</span>
       </a>
 

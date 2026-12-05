@@ -50,6 +50,7 @@
 }
 
 .brand-logo {
+  display: none;
   height: 32px;
   width: auto;
 }

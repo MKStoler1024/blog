@@ -224,6 +224,26 @@
     padding: 0;
   }
 
+  /* 手机顶栏：站点标题换成就地图标（顶栏只剩圆钮，纯图标布局才塞得下），
+     这样 360px 宽也不会把目录按钮挤出屏幕；桌面端仍显示完整标题 */
+  .navbar-brand {
+    flex: 0 0 auto;
+    margin-right: .6rem;
+  }
+
+  .brand-logo {
+    display: block;
+    height: 28px;
+  }
+
+  .brand-name {
+    display: none;
+  }
+
+  .nav-theme-toggler {
+    margin-left: 6px;
+  }
+
   .f-toolbox .search-panel {
     width: 260px;
   }
