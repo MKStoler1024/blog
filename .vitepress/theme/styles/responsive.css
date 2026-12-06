@@ -196,6 +196,35 @@
     font-size: 1.9rem;
   }
 
+  /* 手机文章页改为全宽正文：撤掉 container / row / column 的三层左右留白，
+     同时去掉卡片圆角和阴影。文字仍由 article-head / article-detail 自身保留 20px 内边距，
+     因此是「背景铺满屏幕、正文不贴边」，不会再像一张窄卡片顶在两侧。 */
+  .k-main.no-banner > .container {
+    max-width: none;
+    padding-right: 0;
+    padding-left: 0;
+  }
+
+  .k-main.no-banner .row {
+    margin-right: 0;
+    margin-left: 0;
+  }
+
+  .k-main.no-banner .row > [class^="col-"] {
+    padding-right: 0;
+    padding-left: 0;
+  }
+
+  .k-main.no-banner .article-panel {
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .k-main.no-banner .article-panel:hover {
+    transform: none;
+    box-shadow: none;
+  }
+
   .article-detail {
     padding: 24px 20px;
   }
