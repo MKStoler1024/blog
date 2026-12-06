@@ -557,11 +557,8 @@ const visibleCount = computed(() => visibleSections.value.reduce((total, section
 }
 
 @media (max-width: 640px) {
-    /* 手机上让工具区贴到屏幕两侧（抵消正文 20px 内边距），
-       两列各得约 160px；否则每列只有 141px，长驼峰名只能被掰成两行 */
-    .tool-directory {
-        margin-inline: -20px;
-    }
+    /* 工具目录沿用正文的 20px 左右内边距：文章背景可以铺满屏幕，
+       但搜索、筛选和工具卡片不能贴着设备边缘。 */
 
     /* 手机上：搜索框独占一行，分类选择器与计数并排第二行。
        不再给「分类」留文字标签，所以高 DPI / 极窄屏下也不会被挤成两行 */
