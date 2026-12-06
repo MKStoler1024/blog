@@ -225,6 +225,12 @@
     box-shadow: none;
   }
 
+  /* 手机端文章头图贴住顶栏：正文区不再留顶部空白，
+     否则卡片上方会露出 40px 的页面底色，看起来像一条黑边 */
+  .k-main.is-article.no-banner {
+    padding-top: 0;
+  }
+
   .article-detail {
     padding: 24px 20px;
   }

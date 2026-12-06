@@ -72,7 +72,7 @@ watch(() => route.path, () => {
 
     <Banner v-if="isHome" />
 
-    <main class="k-main" :class="isHome ? 'has-banner' : 'no-banner'">
+    <main class="k-main" :class="[isHome ? 'has-banner' : 'no-banner', { 'is-article': isArticle }]">
       <div class="container">
         <div class="row">
           <div class="col-lg-8 board">
