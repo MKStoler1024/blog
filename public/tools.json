@@ -2677,7 +2677,7 @@
         "name": "HubQueue",
         "description": "",
         "url": "https://forum.smart-teach.cn/d/663",
-        "demoUrl": "https://hubqueue.netlify.app"
+        "downloadUrl": "https://hubqueue.netlify.app"
       },
       {
         "name": "iNKORE.UI.WPF.Modern",
