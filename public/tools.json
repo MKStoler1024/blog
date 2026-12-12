@@ -17,7 +17,7 @@
       {
         "name": "CI-Memory-Optimizer",
         "description": "更好的内存优化",
-        "url": "https://forum.smart-teach.cn/d/2665/30",
+        "url": "https://forum.smart-teach.cn/d/3834",
         "productUrl": "https://github.com/YangZilChris/CI-Memory-Optimizer"
       },
       {
@@ -239,6 +239,12 @@
         "description": "MINI ClassIsland 集控增强引擎",
         "url": "https://forum.smart-teach.cn/d/3572",
         "productUrl": "https://github.com/miniclassisland/plugin"
+      },
+      {
+        "name": "NoDutyToday",
+        "description": "",
+        "url": "https://forum.smart-teach.cn/d/3840",
+        "productUrl": "https://github.com/Tb114/NoDutyToday"
       },
       {
         "name": "ProtectClassIsland",
@@ -482,9 +488,10 @@
       },
       {
         "name": "AntiHugoKanBan",
-        "description": "希沃掌上看班预警及反制 | 提取码: ahkb",
+        "description": "希沃掌上看班预警及反制",
         "url": "https://forum.smart-teach.cn/d/2291",
-        "downloadUrl": "https://wwbeo.lanzouv.com/iL2sM3u12ble"
+        "downloadUrl": "https://wwbeo.lanzouv.com/iL2sM3u12ble",
+        "downloadCode": "ahkb"
       },
       {
         "name": "EasiAuto",
@@ -500,9 +507,10 @@
       },
       {
         "name": "EasiNote SEP",
-        "description": "希沃白板 5 加强 | 提取码: gn32",
+        "description": "希沃白板 5 加强",
         "url": "https://forum.smart-teach.cn/d/3482",
-        "downloadUrl": "https://luyii.lanzouv.com/icV4q4epcypa"
+        "downloadUrl": "https://luyii.lanzouv.com/icV4q4epcypa",
+        "downloadCode": "gn32"
       },
       {
         "name": "ENAL",
@@ -620,6 +628,12 @@
         "productUrl": "https://github.com/ClassTechStar/SmartSideBAR"
       },
       {
+        "name": "StarReminder",
+        "description": "智能进程监控与媒体设备检测系统",
+        "url": "https://forum.smart-teach.cn/d/3849/11",
+        "productUrl": "https://github.com/Vistaminc/StarReminder"
+      },
+      {
         "name": "sw_UDI",
         "description": "希沃 / MAXHUB 一体机 UDI 控制",
         "url": "https://forum.smart-teach.cn/d/3520",
@@ -672,8 +686,8 @@
       {
         "name": "ClassBoard",
         "description": "课堂白板",
-        "url": "https://forum.smart-teach.cn/d/3782",
-        "downloadUrl": "https://aka.doubaocdn.com/s/SgEELh3AGV"
+        "url": "https://forum.smart-teach.cn/d/3831",
+        "downloadUrl": "https://aka.doubaocdn.com/s/zNYcJZralF"
       },
       {
         "name": "icc-0610fix",
@@ -811,7 +825,7 @@
       {
         "name": "SCHOOL_TOOLS_PDF",
         "description": "课堂 PDF 批注白板工具",
-        "url": "https://forum.smart-teach.cn/d/3794",
+        "url": "https://forum.smart-teach.cn/d/3826",
         "productUrl": "https://github.com/me13354091017/SCHOOL_TOOLS_PDF"
       },
       {
@@ -941,6 +955,12 @@
         "productUrl": "https://github.com/typed-sigterm/ex-matcher"
       },
       {
+        "name": "FloatIn",
+        "description": "多功能的多语言词汇辅助记忆",
+        "url": "https://forum.smart-teach.cn/d/3898",
+        "productUrl": "https://github.com/ThunderKiddla02/FloatIn-HTMLver"
+      },
+      {
         "name": "FlyEduDownloader",
         "description": "飞翔教学资源助手",
         "url": "https://forum.smart-teach.cn/d/120",
@@ -989,6 +1009,12 @@
         "productUrl": "https://github.com/SpaceGrey537/listem-mia"
       },
       {
+        "name": "ListeningIsNotLinger",
+        "description": "课堂英语听力播放器",
+        "url": "https://forum.smart-teach.cn/d/3900",
+        "productUrl": "https://github.com/love-code-yeyixiao/ListeningIsNotLinger"
+      },
+      {
         "name": "OrbiBoard",
         "description": "插件化大屏辅助工具",
         "url": "https://forum.smart-teach.cn/d/12",
@@ -1031,15 +1057,39 @@
         "productUrl": "https://github.com/liuyuchen012/check-in"
       },
       {
-        "name": "smartedu-helper",
+        "name": "tchMaterial-parser",
+        "description": "教材下载",
+        "url": "https://github.com/happycola233/tchMaterial-parser",
+        "productUrl": "https://github.com/happycola233/tchMaterial-parser"
+      },
+      {
+        "name": "xuanxuan1231/smartedu-helper",
         "description": "课本下载",
         "url": "https://forum.smart-teach.cn/d/925",
         "productUrl": "https://github.com/xuanxuan1231/smartedu-helper"
       },
       {
+        "name": "yibai99927/smartedu-helper",
+        "description": "课本下载",
+        "url": "https://forum.smart-teach.cn/d/925/13",
+        "productUrl": "https://github.com/yibai99927/smartedu-helper"
+      },
+      {
+        "name": "生物判断题练习器",
+        "description": "",
+        "url": "https://forum.smart-teach.cn/d/3847",
+        "productUrl": "https://aka.doubaocdn.com/s/vHxOULiusd",
+        "downloadUrl": "https://aka.doubaocdn.com/s/VpwR3eYFGh"
+      },
+      {
         "name": "题镜 StudyLens",
         "description": "AI 学习工具",
         "url": "https://forum.smart-teach.cn/d/3707"
+      },
+      {
+        "name": "英语试卷模板",
+        "description": "",
+        "url": "https://forum.smart-teach.cn/d/832"
       },
       {
         "name": "在线卡西欧计算器",
@@ -1361,6 +1411,13 @@
         "productUrl": "https://github.com/SECTL/SecScore"
       },
       {
+        "name": "班级助手",
+        "description": "",
+        "url": "https://forum.smart-teach.cn/d/3884",
+        "downloadUrl": "https://wwanp.lanzoul.com/imnf44jfvh6d",
+        "downloadCode": "9fy4"
+      },
+      {
         "name": "班晓播",
         "description": "智能喊话",
         "url": "https://forum.smart-teach.cn/d/3488",
@@ -1381,6 +1438,12 @@
         "name": "教培工具箱",
         "url": "https://forum.smart-teach.cn/d/2945",
         "productUrl": "https://edu.pbxt.cloud"
+      },
+      {
+        "name": "莫宁岛 pro",
+        "description": "集控一切",
+        "url": "https://forum.smart-teach.cn/d/3887",
+        "archived": true
       },
       {
         "name": "作业过关记录",
@@ -1467,9 +1530,10 @@
     "tools": [
       {
         "name": "BlackScreensaver",
-        "description": "假熄屏工具 | 提取码: abue",
+        "description": "假熄屏工具",
         "url": "https://forum.smart-teach.cn/d/1718",
-        "productUrl": "https://wwbeo.lanzouv.com/iMQtJ3o0eb8b"
+        "downloadUrl": "https://wwbeo.lanzouv.com/iMQtJ3o0eb8b",
+        "downloadCode": "abue"
       },
       {
         "name": "ClassScreenLock",
@@ -1511,6 +1575,12 @@
   {
     "name": "系统增强 / 网络通信",
     "tools": [
+      {
+        "name": "Campus-Melody-Link",
+        "description": "星声校园点歌台",
+        "url": "https://forum.smart-teach.cn/d/624",
+        "productUrl": "https://github.com/gwjcfls/Campus-Melody-Link"
+      },
       {
         "name": "Campux",
         "description": "校园墙运营系统",
@@ -1734,10 +1804,16 @@
     "name": "信息展示与时钟 / 公告或作业或值日面板",
     "tools": [
       {
-        "name": "AssignSticker",
+        "name": "AssignSticker 1",
         "description": "班级一体机桌面作业看板",
         "url": "https://forum.smart-teach.cn/d/1366",
         "productUrl": "https://github.com/SECTL/AssignSticker"
+      },
+      {
+        "name": "AssignSticker 2",
+        "description": "班级一体机桌面作业看板",
+        "url": "https://forum.smart-teach.cn/d/3918",
+        "productUrl": "https://github.com/SECTL/AssignSticker-2"
       },
       {
         "name": "Classworks",
@@ -1751,6 +1827,12 @@
         "description": "修改版",
         "url": "https://forum.smart-teach.cn/d/1665",
         "productUrl": "https://github.com/doudou0720/Classworks"
+      },
+      {
+        "name": "Classworks++",
+        "description": "更好的作业展示板",
+        "url": "https://forum.smart-teach.cn/d/3867",
+        "productUrl": "https://classworksgong.traesite.cn"
       },
       {
         "name": "Corkboard",
@@ -1772,16 +1854,22 @@
       },
       {
         "name": "ExamDisplayScreen",
-        "description": "局域网集控的考试大屏 | 提取码: 1530 (项目), 1d5c (下载)",
+        "description": "局域网集控的考试大屏",
         "url": "https://forum.smart-teach.cn/d/3601",
-        "productUrl": "https://wwbou.lanzouq.com/iAo6U4ftycuf",
-        "downloadUrl": "https://wwbou.lanzouq.com/iCFkX4ftycrc"
+        "downloadUrl": "https://wwbou.lanzouq.com/iAo6U4ftycuf",
+        "downloadCode": "1530"
       },
       {
         "name": "FullScreenNotice",
         "description": "全屏公示",
         "url": "https://forum.smart-teach.cn/d/774",
         "productUrl": "https://github.com/CreeperIsASpy/FullScreenNotice"
+      },
+      {
+        "name": "Homework Manager",
+        "description": "作业显示",
+        "url": "https://forum.smart-teach.cn/d/3829",
+        "productUrl": "https://github.com/AUimpostor/Homework-Manager"
       },
       {
         "name": "HomeworkApp",
@@ -1947,10 +2035,12 @@
         "productUrl": "https://github.com/Zenoblue-moon/smart-teach-forum"
       },
       {
-        "name": "smart-techCNOnHarmonyOS",
+        "name": "SmartTeachForumOnHarmonyOS",
         "description": "智教联盟论坛 HarmonyOS 客户端",
-        "url": "https://forum.smart-teach.cn/d/3688",
-        "productUrl": "https://github.com/ArcLight-netizen/smart-techCNOnHarmonyOS"
+        "url": "https://forum.smart-teach.cn/d/3922",
+        "productUrl": "https://github.com/ArcLight-netizen/smart-techCNOnHarmonyOS",
+        "downloadUrl": "https://wwbjh.lanzouu.com/iBXb54jdf5eb",
+        "downloadCode": "cgh5"
       },
       {
         "name": "SmartTeachCN",
@@ -1983,9 +2073,10 @@
       },
       {
         "name": "XSLT 修复补丁",
-        "description": "提取码: 66pm",
+        "description": "",
         "url": "https://forum.smart-teach.cn/d/3689",
-        "downloadUrl": "https://wwanu.lanzoue.com/iKWdd4gz1a4b"
+        "downloadUrl": "https://wwanu.lanzoue.com/iKWdd4gz1a4b",
+        "downloadCode": "66pm"
       },
       {
         "name": "智教联盟安卓念雪版",
@@ -2059,6 +2150,12 @@
         "description": "PPT 自动进入放映并取消自动换片",
         "url": "https://forum.smart-teach.cn/d/1769",
         "downloadUrl": "https://wwbeo.lanzouv.com/iZiQg3p63w7c"
+      },
+      {
+        "name": "AvFramework",
+        "description": "防病毒工具",
+        "url": "https://forum.smart-teach.cn/d/3923",
+        "productUrl": "https://github.com/Steve20130802/AvFramework"
       },
       {
         "name": "Bloret Launcher",
@@ -2244,10 +2341,11 @@
       },
       {
         "name": "MacType-Configurations",
-        "description": "配置及脚本 | 提取码: Mctp",
+        "description": "配置及脚本",
         "url": "https://forum.smart-teach.cn/d/1853/5",
         "productUrl": "https://github.com/Zhenghao-Wen/MacType-Configurations",
-        "downloadUrl": "https://wwatr.lanzout.com/b00hruntkd"
+        "downloadUrl": "https://wwatr.lanzout.com/b00hruntkd",
+        "downloadCode": "Mctp"
       },
       {
         "name": "mairotator",
@@ -2342,9 +2440,10 @@
       },
       {
         "name": "usb_popup",
-        "description": "U 盘弹窗助手 | 提取码: bw27",
+        "description": "U 盘弹窗助手",
         "url": "https://forum.smart-teach.cn/d/3660",
-        "downloadUrl": "https://hry0809.lanzoul.com/ibiGz4i7c8rc"
+        "downloadUrl": "https://hry0809.lanzoul.com/ibiGz4i7c8rc",
+        "downloadCode": "bw27"
       },
       {
         "name": "USBCopyer",
@@ -2509,9 +2608,10 @@
       },
       {
         "name": "StartPageForEdgeHTML",
-        "description": "仿旧版 Bing 搜索页 | 提取码: 0721",
+        "description": "仿旧版 Bing 搜索页",
         "url": "https://forum.smart-teach.cn/d/2309",
-        "productUrl": "https://wwbeo.lanzouv.com/iXHgo3ueovqj"
+        "productUrl": "https://wwbeo.lanzouv.com/iXHgo3ueovqj",
+        "downloadCode": "0721"
       },
       {
         "name": "M33EBlog",
@@ -2678,9 +2778,16 @@
       },
       {
         "name": "Edutoolset",
-        "description": "工具集 | 提取码: stcn",
+        "description": "工具集",
         "url": "https://forum.smart-teach.cn/d/1785",
-        "downloadUrl": "https://pan.huang1111.cn/s/1QP7ZCv"
+        "downloadUrl": "https://pan.huang1111.cn/s/1QP7ZCv",
+        "downloadCode": "stcn"
+      },
+      {
+        "name": "Glim Package Manager",
+        "description": " 简化系统软件安装",
+        "url": "https://forum.smart-teach.cn/d/1471",
+        "archived": true
       },
       {
         "name": "HubQueue",
@@ -2708,10 +2815,18 @@
         "productUrl": "https://github.com/Macrohard0001/lx-ikun-music-sources"
       },
       {
+        "name": "NeteaseCloudMusicApiEnhanced/api-enhanced",
+        "description": "网易云音乐 API 接口",
+        "url": "https://forum.smart-teach.cn/d/794",
+        "productUrl": "https://github.com/NeteaseCloudMusicApiEnhanced/api-enhanced",
+        "featured": true
+      },
+      {
         "name": "Office 自定义选项卡",
-        "description": "提取码: stcn",
+        "description": "",
         "url": "https://forum.smart-teach.cn/d/2831",
-        "downloadUrl": "https://wwbeo.lanzouv.com/iH0Vq4hlhc3a"
+        "downloadUrl": "https://wwbeo.lanzouv.com/iH0Vq4hlhc3a",
+        "downloadCode": "stcn"
       },
       {
         "name": "OhMyIWB",
@@ -2748,6 +2863,12 @@
         "description": "合并 Inter/Fira Code + 尙古黑体",
         "url": "https://forum.smart-teach.cn/d/3750",
         "productUrl": "https://github.com/unnuTechnology/SumitsugiFont"
+      },
+      {
+        "name": "TrafArch",
+        "description": "票卡解析",
+        "url": "https://forum.smart-teach.cn/d/3282",
+        "productUrl": "https://github.com/TrafArch/TrafArch"
       },
       {
         "name": "UIA-UF",
