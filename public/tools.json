@@ -59,9 +59,10 @@
       },
       {
         "name": "ClassIsland",
-        "description": "HarmonyOS 移植 | 提取码: d52n",
+        "description": "HarmonyOS 移植",
         "url": "https://forum.smart-teach.cn/d/3334",
-        "downloadUrl": "https://wwbjh.lanzouu.com/iMxAK4d7hzmj"
+        "downloadUrl": "https://wwbjh.lanzouu.com/iMxAK4d7hzmj",
+        "downloadCode": "d52n"
       },
       {
         "name": "ClassIsland IOS",
@@ -432,9 +433,10 @@
       },
       {
         "name": "Island",
-        "description": "提取码: ez5l",
+        "description": "",
         "url": "https://forum.smart-teach.cn/d/2283/9",
-        "downloadUrl": "https://wwaqv.lanzouu.com/b014xcyvmj"
+        "downloadUrl": "https://wwaqv.lanzouu.com/b014xcyvmj",
+        "downloadCode": "ez5l"
       },
       {
         "name": "LingYun Class Widgets 1",
@@ -619,28 +621,30 @@
       },
       {
         "name": "sw_UDI",
-        "description": "希沃 / MAXHUB 一体机 UDI 控制 | 提取码: ctrlm",
+        "description": "希沃 / MAXHUB 一体机 UDI 控制",
         "url": "https://forum.smart-teach.cn/d/3520",
         "productUrl": "https://forum.smart-teach.cn/api/fof/download/c7ee9ffd-bb8b-4b16-aa7b-78e947e10511/41622/TiyOp5Iq1T3PcLvETRkFqFCCKuknTrPCvvfBpczo",
-        "downloadUrl": "https://pan.fuwushang.net/s/Bp4ur"
+        "downloadUrl": "https://pan.fuwushang.net/s/Bp4ur",
+        "downloadCode": "ctrlm"
       },
       {
         "name": "白板书写增强",
-        "description": "提取码: ZJLMLT",
+        "description": "",
         "url": "https://forum.smart-teach.cn/d/3664/21",
         "downloadUrl": "https://wwans.lanzoub.com/i4ktJ4heexfi"
       },
       {
         "name": "声卡修复",
-        "description": "提取码: ZJLMLT",
+        "description": "",
         "url": "https://forum.smart-teach.cn/d/3664/21",
         "downloadUrl": "https://wwans.lanzoub.com/i4ktJ4heexfi"
       },
       {
         "name": "希沃视频展台修复",
-        "description": "提取码: ZJLMLT",
+        "description": "",
         "url": "https://forum.smart-teach.cn/d/3664/21",
-        "downloadUrl": "https://wwans.lanzoub.com/b01i6167lc"
+        "downloadUrl": "https://wwans.lanzoub.com/b01i6167lc",
+        "downloadCode": "ZJLMLT"
       },
       {
         "name": "希沃实体机录制按钮触发 OBS 录制",
@@ -650,7 +654,7 @@
       },
       {
         "name": "希沃桌面小工具修复",
-        "description": "提取码: ZJLMLT",
+        "description": "",
         "url": "https://forum.smart-teach.cn/d/3664/21",
         "downloadUrl": "https://wwans.lanzoub.com/i4ktJ4heexfi"
       }
@@ -685,9 +689,10 @@
       },
       {
         "name": "icc-ce-linux",
-        "description": "arm64 Linux 版 ICC-CE | 提取码: 328u",
+        "description": "arm64 Linux 版 ICC-CE",
         "url": "https://forum.smart-teach.cn/d/3760",
-        "downloadUrl": "https://wwbsn.lanzouu.com/i7Ozf4hrli9c"
+        "downloadUrl": "https://wwbsn.lanzouu.com/i7Ozf4hrli9c",
+        "downloadCode": "328u"
       },
       {
         "name": "ICC-CE",
@@ -1717,10 +1722,11 @@
       },
       {
         "name": "ReTime-Testing",
-        "description": "隐式时间进度条小工具 | 提取码: rtt",
+        "description": "隐式时间进度条小工具",
         "url": "https://forum.smart-teach.cn/d/2641",
         "productUrl": "https://github.com/QSMD-wait/ReTime-Testing",
-        "downloadUrl": "https://pan.huang1111.cn/s/nq1OMtm"
+        "downloadUrl": "https://pan.huang1111.cn/s/nq1OMtm",
+        "downloadCode": "rtt"
       }
     ]
   },
@@ -1828,7 +1834,8 @@
       {
         "name": "电子公告栏",
         "url": "https://forum.smart-teach.cn/d/2414",
-        "downloadUrl": "https://pan.xunlei.com/s/VOxu3ej6Ril5_h4CmZSM4zBeA1"
+        "downloadUrl": "https://pan.xunlei.com/s/VOxu3ej6Ril5_h4CmZSM4zBeA1",
+        "downloadCode": "m6q8"
       },
       {
         "name": "作业版",
@@ -1988,7 +1995,8 @@
       {
         "name": "智教联盟论坛 APP",
         "url": "https://forum.smart-teach.cn/d/591",
-        "downloadUrl": "https://1820475734.share.123pan.cn/123pan/tLsmjv-ifADv?pwd=stcn"
+        "downloadUrl": "https://1820475734.share.123pan.cn/123pan/tLsmjv-ifADv?pwd=stcn",
+        "downloadCode": "stcn"
       },
       {
         "name": "智教联盟论坛搜索修复",
@@ -2194,9 +2202,10 @@
       },
       {
         "name": "Hiassistant",
-        "description": "海信一体机 RS232 控制 | 提取码: ctrlm",
+        "description": "海信一体机 RS232 控制",
         "url": "https://forum.smart-teach.cn/d/3445",
-        "downloadUrl": "https://pan.fuwushang.net/s/pd9ul"
+        "downloadUrl": "https://pan.fuwushang.net/s/pd9ul",
+        "downloadCode": "ctrlm"
       },
       {
         "name": "IceMelt",
@@ -2416,7 +2425,7 @@
       },
       {
         "name": "驱动检测与更新",
-        "description": "提取码: ZJLMLT",
+        "description": "",
         "url": "https://forum.smart-teach.cn/d/3664/21",
         "downloadUrl": "https://wwans.lanzoub.com/i4ktJ4heexfi"
       },
@@ -2778,9 +2787,10 @@
       },
       {
         "name": "WJX Auto Submitter",
-        "description": "短信验证码自动提交到问卷星问卷 kernel-su 插件 | 提取码: 16g1",
+        "description": "短信验证码自动提交到问卷星问卷 kernel-su 插件",
         "url": "https://forum.smart-teach.cn/d/3441",
-        "downloadUrl": "https://wwazp.lanzouw.com/b01d7cyf5e"
+        "downloadUrl": "https://wwazp.lanzouw.com/b01d7cyf5e",
+        "downloadCode": "16g1"
       },
       {
         "name": "xidio",

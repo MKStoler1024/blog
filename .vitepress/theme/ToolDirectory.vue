@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from 'vue'
 
-type Tool = { name: string, description?: string, url: string | null, productUrl?: string, downloadUrl?: string, demoUrl?: string, archived?: boolean, featured?: boolean }
+type Tool = { name: string, description?: string, url: string | null, productUrl?: string, downloadUrl?: string, downloadCode?: string, demoUrl?: string, archived?: boolean, featured?: boolean }
 type Section = { name: string, tools: Tool[] }
 
 const query = ref('')
@@ -12,6 +12,30 @@ const loadError = ref(false)
 
 const handleMissingUrl = (tool: Tool) => {
     window.alert(`${tool.name} 暂无可用地址，请等待后续补充。`)
+}
+
+// 网盘提取码：点一下复制，按钮文字临时变成「已复制」
+const copiedKey = ref('')
+let copiedTimer: number | undefined
+const copyCode = async (tool: Tool) => {
+    const code = tool.downloadCode
+    if (!code) return
+    try {
+        await navigator.clipboard.writeText(code)
+    } catch {
+        const area = document.createElement('textarea')
+        area.value = code
+        area.setAttribute('readonly', '')
+        area.style.position = 'fixed'
+        area.style.opacity = '0'
+        document.body.appendChild(area)
+        area.select()
+        document.execCommand('copy')
+        document.body.removeChild(area)
+    }
+    copiedKey.value = `${tool.name}|${code}`
+    window.clearTimeout(copiedTimer)
+    copiedTimer = window.setTimeout(() => { copiedKey.value = '' }, 1600)
 }
 
 onMounted(async () => {
@@ -97,6 +121,11 @@ const visibleCount = computed(() => visibleSections.value.reduce((total, section
                                             rel="noreferrer" title="在线体验：网页版或在线服务">在线</a>
                                         <a v-if="tool.downloadUrl" class="side-link is-download" :href="tool.downloadUrl"
                                             target="_blank" rel="noreferrer" title="下载地址：安装包或网盘">下载</a>
+                                        <button v-if="tool.downloadCode" type="button" class="side-link is-code"
+                                            :title="`网盘提取码：${tool.downloadCode}（点击复制）`"
+                                            @click="copyCode(tool)">
+                                            {{ copiedKey === `${tool.name}|${tool.downloadCode}` ? '已复制' : `提取码 ${tool.downloadCode}` }}
+                                        </button>
                                         <span v-if="tool.archived" class="status">已归档</span>
                                         <span v-else-if="!tool.url" class="status">暂无地址</span>
                                         <span v-else class="arrow" aria-hidden="true">↗</span>
@@ -393,6 +422,20 @@ const visibleCount = computed(() => visibleSections.value.reduce((total, section
     color: var(--color-text);
 }
 
+/* 网盘提取码：可点，等宽字体便于抄写；复制后短暂变成「已复制」 */
+.side-link.is-code {
+    border-style: dashed;
+    color: var(--color-text);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    letter-spacing: .01em;
+    cursor: copy;
+}
+
+.side-link.is-code:hover {
+    border-color: color-mix(in srgb, var(--color-accent) 45%, transparent);
+    color: var(--color-accent-strong);
+}
+
 .arrow {
     color: var(--color-accent);
     font: 1.1rem sans-serif;
@@ -604,8 +647,15 @@ const visibleCount = computed(() => visibleSections.value.reduce((total, section
 
     .tool-side {
         flex: 1 1 100%;
+        flex-wrap: wrap;
         justify-content: flex-start;
         margin-top: .15rem;
+    }
+
+    /* 窄卡里可能出现「项目 + 下载 + 提取码」三枚入口，收紧一点并允许换行 */
+    .side-link {
+        padding: .12rem .3rem;
+        font-size: .64rem;
     }
 
     .tool-side .arrow {
