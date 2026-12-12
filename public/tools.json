@@ -1382,6 +1382,12 @@
         "productUrl": "https://github.com/laosan577622/open_fuckseats"
       },
       {
+        "name": "OpenMemo",
+        "description": "班级备忘录与值日考勤",
+        "url": "https://forum.smart-teach.cn/d/3941",
+        "productUrl": "https://github.com/Michaelshenmo/OpenMemo"
+      },
+      {
         "name": "PointManager",
         "description": "学生积分管理",
         "url": "https://forum.smart-teach.cn/d/3617",
