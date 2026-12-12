@@ -1051,12 +1051,6 @@
         "productUrl": "https://github.com/lic06/Selfstudy_boards"
       },
       {
-        "name": "SignWave",
-        "description": "课堂签到系统",
-        "url": "https://forum.smart-teach.cn/d/2344",
-        "productUrl": "https://github.com/liuyuchen012/check-in"
-      },
-      {
         "name": "tchMaterial-parser",
         "description": "教材下载",
         "url": "https://github.com/happycola233/tchMaterial-parser",
@@ -1280,6 +1274,19 @@
     "name": "教学辅助 / 班级管理",
     "tools": [
       {
+        "name": "AgoraIn v3",
+        "description": "开源课堂打卡与集控平台",
+        "url": "https://forum.smart-teach.cn/d/2344",
+        "productUrl": "https://github.com/liuyuchen012/AgoraIn/tree/v3.2"
+      },
+      {
+        "name": "AgoraIn v4",
+        "description": "闭源课堂签到与教学管理一体化平台",
+        "url": "https://forum.smart-teach.cn/d/2344",
+        "productUrl": "https://doc.615mc.cn",
+        "downloadUrl": "https://doc.615mc.cn/download.html"
+      },
+      {
         "name": "AllClassHelper7Lite",
         "description": "班级大屏班级管理与教学辅助",
         "url": "https://forum.smart-teach.cn/d/510/3",
@@ -1409,6 +1416,18 @@
         "description": "教育积分管理",
         "url": "https://forum.smart-teach.cn/d/1221",
         "productUrl": "https://github.com/SECTL/SecScore"
+      },
+      {
+        "name": "Wanderer",
+        "description": "班级考勤快速记录",
+        "url": "https://forum.smart-teach.cn/d/3736/2",
+        "productUrl": "https://github.com/SECTL/Wanderer"
+      },
+      {
+        "name": "WeLesson",
+        "description": "学员课时预约与扣课",
+        "url": "https://forum.smart-teach.cn/d/3736",
+        "productUrl": "https://gitee.com/soft-m/WeLesson"
       },
       {
         "name": "班级助手",
