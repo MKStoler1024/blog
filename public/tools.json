@@ -3,6 +3,12 @@
     "name": "课表软件 / ClassIsland 相关",
     "tools": [
       {
+        "name": "Acrylic",
+        "description": "磨砂亚克力主题",
+        "url": "https://forum.smart-teach.cn/d/2653",
+        "downloadUrl": "https://wwbou.lanzouq.com/iLLmx434u5gd"
+      },
+      {
         "name": "AdvancedTimeIsland",
         "description": "时间管理插件",
         "url": "https://forum.smart-teach.cn/d/2295",
@@ -36,6 +42,7 @@
         "description": "课表信息显示",
         "url": "https://forum.smart-teach.cn/d/2139",
         "productUrl": "https://github.com/ClassIsland/ClassIsland",
+        "downloadUrl": "https://www.classisland.tech/download",
         "featured": true
       },
       {
@@ -48,11 +55,11 @@
         "name": "ClassIsland InnoSetup",
         "description": "安装程序",
         "url": "https://forum.smart-teach.cn/d/3046/5",
-        "productUrl": "https://github.com/1312333/ClassIsland/releases"
+        "downloadUrl": "https://github.com/1312333/ClassIsland/releases"
       },
       {
         "name": "ClassIsland",
-        "description": "HarmonyOS 移植",
+        "description": "HarmonyOS 移植 | 提取码: d52n",
         "url": "https://forum.smart-teach.cn/d/3334",
         "downloadUrl": "https://wwbjh.lanzouu.com/iMxAK4d7hzmj"
       },
@@ -75,16 +82,11 @@
         "productUrl": "https://setsex.rth1.xyz/ClassIsland%E6%A1%A3%E6%A1%88%E7%BC%96%E8%BE%91%E5%99%A8.html"
       },
       {
-        "name": "ClassIsland 液态玻璃 & 磨砂亚克力主题",
-        "description": "主题",
-        "url": "https://forum.smart-teach.cn/d/2653",
-        "downloadUrl": "https://wwbou.lanzouq.com/if3rW434u5he"
-      },
-      {
         "name": "ClassIsland-LiquidGlass",
         "description": "实时液态玻璃",
         "url": "https://forum.smart-teach.cn/d/2653/11",
-        "productUrl": "https://github.com/LYN-luyuan-code/ClassIsland-LiquidGlass"
+        "productUrl": "https://github.com/LYN-luyuan-code/ClassIsland-LiquidGlass",
+        "downloadUrl": "https://wwbou.lanzouq.com/if3rW434u5he"
       },
       {
         "name": "ClassIsland-Theme-Next",
@@ -202,6 +204,12 @@
         "productUrl": "https://gitlab.com/dubi906w/dubiisland"
       },
       {
+        "name": "LiquidGlass",
+        "description": "液态玻璃主题",
+        "url": "https://forum.smart-teach.cn/d/2653",
+        "downloadUrl": "https://wwbou.lanzouq.com/if3rW434u5he"
+      },
+      {
         "name": "miniclassisland/core",
         "description": "MINI ClassIsland 集控核心",
         "url": "https://forum.smart-teach.cn/d/3572",
@@ -275,7 +283,8 @@
         "name": "YRAND",
         "description": "课堂随机点名插件",
         "url": "https://forum.smart-teach.cn/d/3581",
-        "productUrl": "https://github.com/Ycj1026/YRAND"
+        "productUrl": "https://github.com/Ycj1026/YRAND",
+        "downloadUrl": "https://ade236ccde4e195c4.app.workbuddy.host/?sharecode=UV5IFW4S3E"
       },
       {
         "name": "ZongziTEK 黑板贴连接器",
@@ -316,6 +325,7 @@
         "description": "课程表的终极形态",
         "url": "https://forum.smart-teach.cn/d/2632",
         "productUrl": "https://github.com/RinLit-233-shiroko/Class-Widgets-2",
+        "downloadUrl": "https://classwidgets.rinlit.cn/?panel=download",
         "featured": true
       },
       {
@@ -405,7 +415,14 @@
         "name": "HyperSchedule",
         "description": "Android 课程表应用",
         "url": "https://forum.smart-teach.cn/d/1475/66",
-        "productUrl": "https://github.com/Jursin/HyperSchedule"
+        "productUrl": "https://github.com/Jursin/HyperSchedule",
+        "downloadUrl": "https://hyperschedule.jursin.top/assets/hyperschedule-arm64-v8a-release.apk"
+      },
+      {
+        "name": "HyperSchedule-for-Band",
+        "description": "腕上课程表",
+        "url": "https://forum.smart-teach.cn/d/1475",
+        "productUrl": "https://github.com/Jursin/HyperSchedule-for-Band"
       },
       {
         "name": "iClass",
@@ -415,8 +432,9 @@
       },
       {
         "name": "Island",
+        "description": "提取码: ez5l",
         "url": "https://forum.smart-teach.cn/d/2283/9",
-        "productUrl": "https://1816324438.share.123pan.cn/123pan/PyAqVv-PCg8v"
+        "downloadUrl": "https://wwaqv.lanzouu.com/b014xcyvmj"
       },
       {
         "name": "LingYun Class Widgets 1",
@@ -428,7 +446,8 @@
         "name": "LingYun Class Widgets 2",
         "description": "闭源版",
         "url": "https://forum.smart-teach.cn/d/2998",
-        "productUrl": "https://www.yamikani.cn/"
+        "productUrl": "https://www.yamikani.cn",
+        "downloadUrl": "https://www.yamikani.cn/download"
       },
       {
         "name": "MornheIsland",
@@ -441,12 +460,6 @@
         "description": "桌面课表小组件",
         "url": "https://forum.smart-teach.cn/d/2123",
         "productUrl": "https://github.com/mangchenofficial/NEO-ClassBoard"
-      },
-      {
-        "name": "Schedule-Vela",
-        "description": "腕上课程表",
-        "url": "https://forum.smart-teach.cn/d/1475",
-        "productUrl": "https://github.com/Jursin/Schedule-Vela"
       },
       {
         "name": "TimeNest",
@@ -467,9 +480,9 @@
       },
       {
         "name": "AntiHugoKanBan",
-        "description": "希沃掌上看班预警及反制",
+        "description": "希沃掌上看班预警及反制 | 提取码: ahkb",
         "url": "https://forum.smart-teach.cn/d/2291",
-        "productUrl": "https://pan.huang1111.cn/s/oXOO9S8"
+        "downloadUrl": "https://wwbeo.lanzouv.com/iL2sM3u12ble"
       },
       {
         "name": "EasiAuto",
@@ -485,7 +498,7 @@
       },
       {
         "name": "EasiNote SEP",
-        "description": "希沃白板 5 加强",
+        "description": "希沃白板 5 加强 | 提取码: gn32",
         "url": "https://forum.smart-teach.cn/d/3482",
         "downloadUrl": "https://luyii.lanzouv.com/icV4q4epcypa"
       },
@@ -493,13 +506,14 @@
         "name": "ENAL",
         "description": "希沃易登",
         "url": "https://forum.smart-teach.cn/d/124",
-        "productUrl": "https://file.iceawa.com/ICETeamDrive-OneDrive/ENAL/Ver"
+        "downloadUrl": "https://file.iceawa.com/ICETeamDrive-OneDrive/ENAL/Ver"
       },
       {
         "name": "ENAL-rs",
         "description": "基于 Rust 的希沃白板单点登录代理服务",
         "url": "https://forum.smart-teach.cn/d/2422",
-        "productUrl": "https://github.com/xiaofeiTM233/ENAL"
+        "productUrl": "https://github.com/xiaofeiTM233/ENAL",
+        "downloadUrl": "https://1812209757.share.123pan.cn/123pan/rWtrVv-gqgcA"
       },
       {
         "name": "ENAnalyzer",
@@ -553,7 +567,7 @@
         "name": "Seewo-SC06-light-to-photo",
         "description": "SC06 展台单人拍照辅助",
         "url": "https://forum.smart-teach.cn/d/60",
-        "productUrl": "https://github.com/Mike-Luo-Leap/Seewo-SC06-light-to-photo/"
+        "productUrl": "https://github.com/Mike-Luo-Leap/Seewo-SC06-light-to-photo"
       },
       {
         "name": "SeewoAutoLogin",
@@ -605,25 +619,26 @@
       },
       {
         "name": "sw_UDI",
-        "description": "希沃 / MAXHUB 一体机 UDI 控制",
+        "description": "希沃 / MAXHUB 一体机 UDI 控制 | 提取码: ctrlm",
         "url": "https://forum.smart-teach.cn/d/3520",
-        "productUrl": "https://github.com/kxc299/sw_UDI"
+        "productUrl": "https://forum.smart-teach.cn/api/fof/download/c7ee9ffd-bb8b-4b16-aa7b-78e947e10511/41622/TiyOp5Iq1T3PcLvETRkFqFCCKuknTrPCvvfBpczo",
+        "downloadUrl": "https://pan.fuwushang.net/s/Bp4ur"
       },
       {
         "name": "白板书写增强",
-        "description": "",
+        "description": "提取码: ZJLMLT",
         "url": "https://forum.smart-teach.cn/d/3664/21",
         "downloadUrl": "https://wwans.lanzoub.com/i4ktJ4heexfi"
       },
       {
         "name": "声卡修复",
-        "description": "",
+        "description": "提取码: ZJLMLT",
         "url": "https://forum.smart-teach.cn/d/3664/21",
         "downloadUrl": "https://wwans.lanzoub.com/i4ktJ4heexfi"
       },
       {
         "name": "希沃视频展台修复",
-        "description": "",
+        "description": "提取码: ZJLMLT",
         "url": "https://forum.smart-teach.cn/d/3664/21",
         "downloadUrl": "https://wwans.lanzoub.com/iBtjr4grf7hc"
       },
@@ -635,7 +650,7 @@
       },
       {
         "name": "希沃桌面小工具修复",
-        "description": "",
+        "description": "提取码: ZJLMLT",
         "url": "https://forum.smart-teach.cn/d/3664/21",
         "downloadUrl": "https://wwans.lanzoub.com/i4ktJ4heexfi"
       }
@@ -654,7 +669,7 @@
         "name": "ClassBoard",
         "description": "课堂白板",
         "url": "https://forum.smart-teach.cn/d/3782",
-        "productUrl": "https://aka.doubaocdn.com/s/SgEELh3AGV"
+        "downloadUrl": "https://aka.doubaocdn.com/s/SgEELh3AGV"
       },
       {
         "name": "icc-0610fix",
@@ -670,7 +685,7 @@
       },
       {
         "name": "icc-ce-linux",
-        "description": "arm64 Linux 版 ICC-CE",
+        "description": "arm64 Linux 版 ICC-CE | 提取码: 328u",
         "url": "https://forum.smart-teach.cn/d/3760",
         "downloadUrl": "https://wwbsn.lanzouu.com/i7Ozf4hrli9c"
       },
@@ -679,6 +694,7 @@
         "description": "InkCanvasForClass 社区版",
         "url": "https://forum.smart-teach.cn/d/467",
         "productUrl": "https://github.com/InkCanvasForClass/community",
+        "downloadUrl": "https://iccce.ink/#release-info",
         "featured": true
       },
       {
@@ -701,7 +717,7 @@
       {
         "name": "Ink Canvas Ultra",
         "url": "https://forum.smart-teach.cn/d/3142",
-        "productUrl": "https://github.com/muqiu-pika/Ink-Canvas-Ultra/"
+        "productUrl": "https://github.com/muqiu-pika/Ink-Canvas-Ultra"
       },
       {
         "name": "Ink-Canvas-Plus",
@@ -729,8 +745,8 @@
         "name": "Inkways",
         "description": "集成式墨迹批注套件",
         "url": "https://forum.smart-teach.cn/d/77",
-        "archived": true,
-        "productUrl": "https://github.com/Inkways/Inkways"
+        "productUrl": "https://github.com/Inkways/Inkways",
+        "archived": true
       },
       {
         "name": "LanStartWrite",
@@ -778,7 +794,8 @@
         "name": "RimePPT",
         "description": "雾凇 PPT 助手",
         "url": "https://forum.smart-teach.cn/d/3178",
-        "productUrl": "https://rimeppt.myxmjy.top"
+        "productUrl": "https://rimeppt.myxmjy.top",
+        "downloadUrl": "https://apps.microsoft.com/detail/9MV9Q91FTTFZ"
       },
       {
         "name": "SCHOOL_TOOLS_BOARD",
@@ -869,6 +886,7 @@
         "description": "屏幕批注",
         "url": "https://forum.smart-teach.cn/d/51",
         "productUrl": "https://github.com/Alan-CRL/Inkeys",
+        "downloadUrl": "https://www.inkeys.top/download.html",
         "featured": true
       }
     ]
@@ -909,8 +927,7 @@
       {
         "name": "Education Copilot",
         "description": "教学辅助",
-        "url": "https://forum.smart-teach.cn/d/1542",
-        "downloadUrl": "https://realitytech.my.canvasite.cn/download"
+        "url": "https://forum.smart-teach.cn/d/1542"
       },
       {
         "name": "ExMatcher",
@@ -1046,7 +1063,8 @@
         "name": "CyreneNameRoller",
         "description": "课堂随机点名",
         "url": "https://forum.smart-teach.cn/d/2338",
-        "productUrl": "https://github.com/StarCyrene/CyreneNameRoller"
+        "productUrl": "https://github.com/StarCyrene/CyreneNameRoller",
+        "downloadUrl": "https://star.cyrene.hk/products/cyrenes-name-roller"
       },
       {
         "name": "EasiVote",
@@ -1058,7 +1076,7 @@
         "name": "EasyCounter",
         "description": "易计票",
         "url": "https://forum.smart-teach.cn/d/1293",
-        "productUrl": "https://jipiao.zhrhello.top/"
+        "productUrl": "https://jipiao.zhrhello.top"
       },
       {
         "name": "ExCaller",
@@ -1099,7 +1117,8 @@
       {
         "name": "NamePickerPlus",
         "url": "https://forum.smart-teach.cn/d/2278",
-        "productUrl": "https://github.com/hxh230802/NamePickerPlus"
+        "productUrl": "https://github.com/hxh230802/NamePickerPlus",
+        "archived": true
       },
       {
         "name": "PyClassTool",
@@ -1141,7 +1160,7 @@
         "name": "Randamer",
         "description": "易点名",
         "url": "https://forum.smart-teach.cn/d/2737",
-        "productUrl": "https://easyclass.zhrhello.top/"
+        "productUrl": "https://easyclass.zhrhello.top"
       },
       {
         "name": "RandomName",
@@ -1198,7 +1217,7 @@
       {
         "name": "灵机抽号",
         "url": "https://forum.smart-teach.cn/d/2479",
-        "productUrl": "https://aiwb.smart-teach.cn/"
+        "productUrl": "https://btdbjy.lanzoum.com/ih9Wd3z6idbc"
       }
     ]
   },
@@ -1239,7 +1258,7 @@
         "name": "ClassManager",
         "description": "班级管家",
         "url": "https://forum.smart-teach.cn/d/1923",
-        "productUrl": "https://pan.quark.cn/s/c18c52aa1985"
+        "downloadUrl": "https://pan.quark.cn/s/c18c52aa1985"
       },
       {
         "name": "ClassManager",
@@ -1280,19 +1299,19 @@
         "name": "ICE 冰核智能教务",
         "description": "智慧课堂生态与课程管理系统",
         "url": "https://forum.smart-teach.cn/d/263",
-        "productUrl": "https://github.com/Intelligent-Class-Ecosystem/"
+        "productUrl": "https://github.com/Intelligent-Class-Ecosystem"
       },
       {
         "name": "ImNotJiahao",
         "description": "隐身智能管控",
         "url": "https://forum.smart-teach.cn/d/2762",
-        "productUrl": "https://github.com/DryIce-cc/ImNotJiahao"
+        "archived": true
       },
       {
         "name": "NetClassMgr",
         "description": "智慧班级管理系统",
         "url": "https://forum.smart-teach.cn/d/1767",
-        "productUrl": "https://netclass.nbjqc.cn/"
+        "productUrl": "https://netclass.nbjqc.cn"
       },
       {
         "name": "open_fuckseats",
@@ -1340,7 +1359,7 @@
         "name": "班晓播",
         "description": "智能喊话",
         "url": "https://forum.smart-teach.cn/d/3488",
-        "productUrl": "https://my.feishu.cn/docx/Jh9tdj7IXokyETxrSztcenoZn0b"
+        "downloadUrl": "https://my.feishu.cn/docx/Jh9tdj7IXokyETxrSztcenoZn0b"
       },
       {
         "name": "不想班管",
@@ -1385,7 +1404,8 @@
         "name": "CyreneCompass",
         "description": "Fluent Design 悬浮球",
         "url": "https://forum.smart-teach.cn/d/2696",
-        "productUrl": "https://star.cyrene.hk/products/cyrenes-compass"
+        "productUrl": "https://github.com/Cyrene2008/CyreneCompass",
+        "downloadUrl": "https://star.cyrene.hk/products/cyrenes-compass"
       },
       {
         "name": "DiffiTouch",
@@ -1442,7 +1462,7 @@
     "tools": [
       {
         "name": "BlackScreensaver",
-        "description": "假熄屏工具",
+        "description": "假熄屏工具 | 提取码: abue",
         "url": "https://forum.smart-teach.cn/d/1718",
         "productUrl": "https://wwbeo.lanzouv.com/iMQtJ3o0eb8b"
       },
@@ -1450,7 +1470,8 @@
         "name": "ClassScreenLock",
         "description": "班级计算机屏幕锁与课堂纪律辅助",
         "url": "https://forum.smart-teach.cn/d/1146",
-        "productUrl": "https://github.com/jiugulixiaoniu/ClassScreenLock"
+        "productUrl": "https://github.com/ClassScreenLock/ClassScreenLock",
+        "downloadUrl": "https://classscreenlock.us.ci/download"
       },
       {
         "name": "Lock Screen for Class",
@@ -1473,7 +1494,7 @@
       {
         "name": "假熄屏工具",
         "url": "https://forum.smart-teach.cn/d/2475",
-        "productUrl": "https://1854463478.share.123pan.cn/123pan/p0Q2vd-YJxuH"
+        "downloadUrl": "https://1854463478.share.123pan.cn/123pan/p0Q2vd-YJxuH"
       },
       {
         "name": "网页屏蔽脚本",
@@ -1537,7 +1558,8 @@
         "name": "RimeNotice",
         "description": "QQ 通知",
         "url": "https://forum.smart-teach.cn/d/3346",
-        "productUrl": "https://github.com/WRMYX/RimeNotice"
+        "productUrl": "https://github.com/WRMYX/RimeNotice",
+        "downloadUrl": "https://apps.microsoft.com/detail/9P8J1LBNZV2D"
       },
       {
         "name": "SMS Code Sync",
@@ -1562,7 +1584,7 @@
         "name": "WinNAS",
         "description": "局域网文件共享与协作系统",
         "url": "https://forum.smart-teach.cn/d/1697",
-        "productUrl": "https://pan.quark.cn/s/4066f5551975"
+        "downloadUrl": "https://pan.quark.cn/s/4066f5551975"
       },
       {
         "name": "验证码转发器",
@@ -1584,7 +1606,8 @@
         "name": "CyTime",
         "description": "昔时",
         "url": "https://forum.smart-teach.cn/d/2909",
-        "productUrl": "https://github.com/Cyrene2008/CyTime"
+        "productUrl": "https://github.com/Cyrene2008/CyTime",
+        "downloadUrl": "https://star.cyrene.hk/products/cytime"
       },
       {
         "name": "ExamBroadcast",
@@ -1648,7 +1671,7 @@
         "name": "CountdownFree",
         "description": "倒计时",
         "url": "https://forum.smart-teach.cn/d/2170",
-        "productUrl": "https://github.com/HHCL233/countdown-free/"
+        "productUrl": "https://github.com/HHCL233/countdown-free"
       },
       {
         "name": "eGZ-board",
@@ -1694,9 +1717,10 @@
       },
       {
         "name": "ReTime-Testing",
-        "description": "隐式时间进度条小工具",
+        "description": "隐式时间进度条小工具 | 提取码: rtt",
         "url": "https://forum.smart-teach.cn/d/2641",
-        "productUrl": "https://github.com/QSMD-wait/ReTime-Testing"
+        "productUrl": "https://github.com/QSMD-wait/ReTime-Testing",
+        "downloadUrl": "https://pan.huang1111.cn/s/nq1OMtm"
       }
     ]
   },
@@ -1742,9 +1766,10 @@
       },
       {
         "name": "ExamDisplayScreen",
-        "description": "局域网集控的考试大屏",
+        "description": "局域网集控的考试大屏 | 提取码: 1530 (项目), 1d5c (下载)",
         "url": "https://forum.smart-teach.cn/d/3601",
-        "downloadUrl": "https://wwbou.lanzouq.com/iAo6U4ftycuf"
+        "productUrl": "https://wwbou.lanzouq.com/iAo6U4ftycuf",
+        "downloadUrl": "https://wwbou.lanzouq.com/iCFkX4ftycrc"
       },
       {
         "name": "FullScreenNotice",
@@ -1803,12 +1828,12 @@
       {
         "name": "电子公告栏",
         "url": "https://forum.smart-teach.cn/d/2414",
-        "productUrl": "https://pan.xunlei.com/s/VOxu3ej6Ril5_h4CmZSM4zBeA1"
+        "downloadUrl": "https://pan.xunlei.com/s/VOxu3ej6Ril5_h4CmZSM4zBeA1"
       },
       {
         "name": "作业版",
         "url": "https://forum.smart-teach.cn/d/3048/42",
-        "productUrl": "https://cik07-cos.7moor-fs2.com/im/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/d44cf7f1ef6b3157/%E4%BD%9C%E4%B8%9A%E6%9D%BF.zip"
+        "downloadUrl": "https://cik07-cos.7moor-fs2.com/im/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/d44cf7f1ef6b3157/%E4%BD%9C%E4%B8%9A%E6%9D%BF.zip"
       },
       {
         "name": "作业展板",
@@ -1951,7 +1976,7 @@
       },
       {
         "name": "XSLT 修复补丁",
-        "description": "",
+        "description": "提取码: 66pm",
         "url": "https://forum.smart-teach.cn/d/3689",
         "downloadUrl": "https://wwanu.lanzoue.com/iKWdd4gz1a4b"
       },
@@ -1963,12 +1988,12 @@
       {
         "name": "智教联盟论坛 APP",
         "url": "https://forum.smart-teach.cn/d/591",
-        "productUrl": "https://1820475734.share.123pan.cn/123pan/tLsmjv-ifADv?pwd=stcn"
+        "downloadUrl": "https://1820475734.share.123pan.cn/123pan/tLsmjv-ifADv?pwd=stcn"
       },
       {
         "name": "智教联盟论坛搜索修复",
         "url": "https://forum.smart-teach.cn/d/1128",
-        "productUrl": "https://scriptcat.org/zh-CN/script-show-page/5212"
+        "downloadUrl": "https://scriptcat.org/zh-CN/script-show-page/5212"
       },
       {
         "name": "智教联盟论坛搜索修复 #2",
@@ -2049,25 +2074,28 @@
         "name": "ClassSoftwareHub-Desktop",
         "description": "工具箱 (Win10+)",
         "url": "https://forum.smart-teach.cn/d/3515",
-        "productUrl": "https://github.com/c1201y/ClassSoftwareHub-Desktop"
+        "productUrl": "https://github.com/c1201y/ClassSoftwareHub-Desktop",
+        "downloadUrl": "https://classsoftwarehub.cn/#/desktop"
       },
       {
         "name": "ClassSoftwareHub-windows7",
         "description": "工具箱 (Win7 SP1+)",
         "url": "https://forum.smart-teach.cn/d/3515",
-        "productUrl": "https://github.com/c1201y/ClassSoftwareHub-windows7"
+        "productUrl": "https://github.com/c1201y/ClassSoftwareHub-windows7",
+        "downloadUrl": "https://classsoftwarehub.cn/#/desktop"
       },
       {
         "name": "ClassSoftwareHub-Android",
         "description": "工具箱 (Android)",
         "url": "https://forum.smart-teach.cn/d/3515",
-        "productUrl": "https://github.com/c1201y/ClassSoftwareHub-Android"
+        "productUrl": "https://github.com/c1201y/ClassSoftwareHub-Android",
+        "downloadUrl": "https://classsoftwarehub.cn/#/desktop"
       },
       {
         "name": "CppSekai",
         "description": "Project Sekai 模拟器",
         "url": "https://forum.smart-teach.cn/d/3037",
-        "productUrl": "https://github.com/BSOD-MEMZ/CppSekai/"
+        "productUrl": "https://github.com/BSOD-MEMZ/CppSekai"
       },
       {
         "name": "CppSekai-droid",
@@ -2157,7 +2185,7 @@
         "name": "fox-hunter",
         "description": "银狐猎手",
         "url": "https://forum.smart-teach.cn/d/2595",
-        "productUrl": "https://github.com/hxtecc/fox-hunter/"
+        "productUrl": "https://github.com/hxtecc/fox-hunter"
       },
       {
         "name": "Github 仓库信息获取器",
@@ -2166,9 +2194,9 @@
       },
       {
         "name": "Hiassistant",
-        "description": "海信一体机 RS232 控制",
+        "description": "海信一体机 RS232 控制 | 提取码: ctrlm",
         "url": "https://forum.smart-teach.cn/d/3445",
-        "productUrl": "https://github.com/kxc299/Hiassistant"
+        "downloadUrl": "https://pan.fuwushang.net/s/pd9ul"
       },
       {
         "name": "IceMelt",
@@ -2206,10 +2234,11 @@
         "productUrl": "https://github.com/2-2-3-trimethylpentane/LXMusicHelper"
       },
       {
-        "name": "MacType",
-        "description": "配置及脚本",
+        "name": "MacType-Configurations",
+        "description": "配置及脚本 | 提取码: Mctp",
         "url": "https://forum.smart-teach.cn/d/1853/5",
-        "productUrl": "https://wwatr.lanzout.com/b00hruntkd"
+        "productUrl": "https://github.com/Zhenghao-Wen/MacType-Configurations",
+        "downloadUrl": "https://wwatr.lanzout.com/b00hruntkd"
       },
       {
         "name": "mairotator",
@@ -2227,7 +2256,8 @@
         "name": "OhMyLockScreen",
         "description": "Windows 锁屏自定义",
         "url": "https://forum.smart-teach.cn/d/3714",
-        "productUrl": "https://github.com/HelloWRC/OhMyLockScreen"
+        "productUrl": "https://github.com/HelloWRC/OhMyLockScreen",
+        "downloadUrl": "https://apps.microsoft.com/detail/9pnh2x9k2v25"
       },
       {
         "name": "olykin/ClassDesktopManager",
@@ -2251,7 +2281,7 @@
         "name": "PrismCore",
         "description": "电脑综合优化",
         "url": "https://forum.smart-teach.cn/d/1296",
-        "productUrl": "https://github.com/WSXYT/PrismCore/"
+        "productUrl": "https://github.com/WSXYT/PrismCore"
       },
       {
         "name": "Qt2PECMD",
@@ -2303,9 +2333,9 @@
       },
       {
         "name": "usb_popup",
-        "description": "U 盘弹窗助手",
+        "description": "U 盘弹窗助手 | 提取码: bw27",
         "url": "https://forum.smart-teach.cn/d/3660",
-        "productUrl": "https://1831999516.share.123pan.cn/123pan/a7zVjv-5nEvv"
+        "downloadUrl": "https://hry0809.lanzoul.com/ibiGz4i7c8rc"
       },
       {
         "name": "USBCopyer",
@@ -2386,7 +2416,7 @@
       },
       {
         "name": "驱动检测与更新",
-        "description": "",
+        "description": "提取码: ZJLMLT",
         "url": "https://forum.smart-teach.cn/d/3664/21",
         "downloadUrl": "https://wwans.lanzoub.com/i4ktJ4heexfi"
       },
@@ -2431,7 +2461,7 @@
         "name": "ClassGameMaster",
         "description": "班级课间游戏软件管理",
         "url": "https://forum.smart-teach.cn/d/1292",
-        "productUrl": "https://www.123865.com/s/OgjjVv-HsFih"
+        "productUrl": "https://1817487008.share.123pan.cn/123pan/OgjjVv-HsFih"
       },
       {
         "name": "Classhome",
@@ -2443,7 +2473,7 @@
         "name": "ClassSoftwareHub",
         "description": "常用软件下载站",
         "url": "https://forum.smart-teach.cn/d/2969",
-        "productUrl": "https://classsoftwarehub.us.ci/"
+        "productUrl": "https://classsoftwarehub.us.ci"
       },
       {
         "name": "CsesWebEditor",
@@ -2470,7 +2500,7 @@
       },
       {
         "name": "StartPageForEdgeHTML",
-        "description": "仿旧版 Bing 搜索页",
+        "description": "仿旧版 Bing 搜索页 | 提取码: 0721",
         "url": "https://forum.smart-teach.cn/d/2309",
         "productUrl": "https://wwbeo.lanzouv.com/iXHgo3ueovqj"
       },
@@ -2524,7 +2554,7 @@
       {
         "name": "电教委员交接手册",
         "url": "https://forum.smart-teach.cn/d/2757",
-        "productUrl": "https://1845171774.share.123pan.cn/123pan/hXEzTd-A0EjH"
+        "downloadUrl": "https://1845171774.share.123pan.cn/123pan/hXEzTd-A0EjH"
       },
       {
         "name": "电教委员指南",
@@ -2635,11 +2665,11 @@
         "name": "CyQuote",
         "description": "昔言",
         "url": "https://forum.smart-teach.cn/d/2909",
-        "productUrl": "https://time.cyrene.hk/api/"
+        "productUrl": "https://time.cyrene.hk/api"
       },
       {
         "name": "Edutoolset",
-        "description": "工具集",
+        "description": "工具集 | 提取码: stcn",
         "url": "https://forum.smart-teach.cn/d/1785",
         "downloadUrl": "https://pan.huang1111.cn/s/1QP7ZCv"
       },
@@ -2647,7 +2677,7 @@
         "name": "HubQueue",
         "description": "",
         "url": "https://forum.smart-teach.cn/d/663",
-        "demoUrl": "https://hubqueue.netlify.app/"
+        "demoUrl": "https://hubqueue.netlify.app"
       },
       {
         "name": "iNKORE.UI.WPF.Modern",
@@ -2670,8 +2700,9 @@
       },
       {
         "name": "Office 自定义选项卡",
+        "description": "提取码: stcn",
         "url": "https://forum.smart-teach.cn/d/2831",
-        "productUrl": "https://1816324438.share.123pan.cn/123pan/PyAqVv-MoGlv"
+        "downloadUrl": "https://wwbeo.lanzouv.com/iH0Vq4hlhc3a"
       },
       {
         "name": "OhMyIWB",
@@ -2747,7 +2778,7 @@
       },
       {
         "name": "WJX Auto Submitter",
-        "description": "短信验证码自动提交到问卷星问卷 kernel-su 插件",
+        "description": "短信验证码自动提交到问卷星问卷 kernel-su 插件 | 提取码: 16g1",
         "url": "https://forum.smart-teach.cn/d/3441",
         "downloadUrl": "https://wwazp.lanzouw.com/b01d7cyf5e"
       },
