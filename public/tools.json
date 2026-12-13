@@ -187,6 +187,12 @@
         "productUrl": "https://github.com/fengjian868/HolidayCountdown"
       },
       {
+        "name": "IconPacksForClassIsland",
+        "description": "自定义天气显示图标库",
+        "url": "https://forum.smart-teach.cn/d/3189/4",
+        "productUrl": "https://codeberg.org/mark-mtr/IconPacksForClassIsland"
+      },
+      {
         "name": "IslandCaller",
         "description": "ClassIsland 点名器",
         "url": "https://forum.smart-teach.cn/d/1336",
@@ -267,6 +273,12 @@
         "description": "值日表解决方案",
         "url": "https://forum.smart-teach.cn/d/3424",
         "productUrl": "https://github.com/morninghu2026/classisland-simpleduty"
+      },
+      {
+        "name": "szAlarmForClassIsland",
+        "description": "天气预警",
+        "url": "https://forum.smart-teach.cn/d/3189/4",
+        "productUrl": "https://codeberg.org/mark-mtr/szAlarmForClassIsland"
       },
       {
         "name": "UIAccessX",
@@ -589,7 +601,8 @@
         "name": "SeewoAutoLogin",
         "description": "希沃白板自动登录",
         "url": "https://forum.smart-teach.cn/d/2346/13",
-        "productUrl": "https://github.com/CJKmkp/SeewoAutoLogin"
+        "productUrl": "https://github.com/CJKmkp/SeewoAutoLogin",
+        "downloadUrl": "https://github.com/CJKmkp/SeewoAutoLogin/actions/workflows/build-standalone.yml"
       },
       {
         "name": "SeewoHUB",
@@ -694,6 +707,12 @@
         "description": "课堂白板",
         "url": "https://forum.smart-teach.cn/d/3831",
         "downloadUrl": "https://aka.doubaocdn.com/s/zNYcJZralF"
+      },
+      {
+        "name": "CreeperAWA/Inkeys",
+        "description": "支持自动收纳的 Inkeys",
+        "url": "https://forum.smart-teach.cn/d/3478/154",
+        "productUrl": "https://github.com/CreeperAWA/Inkeys"
       },
       {
         "name": "icc-0610fix",
@@ -2423,6 +2442,12 @@
         "productUrl": "https://github.com/WSXYT/PrismCore"
       },
       {
+        "name": "QMailDesk",
+        "description": "本地优先、轻量化且多服务商桌面邮件客户端",
+        "url": "https://forum.smart-teach.cn/d/3944",
+        "productUrl": "https://github.com/YIGEZIJUE/qmaildesk"
+      },
+      {
         "name": "Qt2PECMD",
         "description": ".ui 转 PECMD",
         "url": "https://forum.smart-teach.cn/d/2609",
@@ -2445,6 +2470,12 @@
         "description": "教学辅助软件下载器",
         "url": "https://forum.smart-teach.cn/d/74",
         "productUrl": "https://github.com/SectionIstool/SectionIstool"
+      },
+      {
+        "name": "SecureVault",
+        "description": "本地 Windows 密码管理器",
+        "url": "https://forum.smart-teach.cn/d/3952",
+        "productUrl": "https://github.com/SnowCodeDev/SecureVault"
       },
       {
         "name": "Sidebar for Class",
@@ -2872,12 +2903,6 @@
         "description": "PPT 互操作 SDK",
         "url": "https://forum.smart-teach.cn/d/3033",
         "productUrl": "https://sfkgr.me/a/pptmon"
-      },
-      {
-        "name": "QMailDesk",
-        "description": "本地优先、轻量化且多服务商桌面邮件客户端",
-        "url": "https://forum.smart-teach.cn/d/3944",
-        "productUrl": "https://github.com/YIGEZIJUE/qmaildesk"
       },
       {
         "name": "Rin-UI",
