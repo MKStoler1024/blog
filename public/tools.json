@@ -445,6 +445,12 @@
         "downloadCode": "ez5l"
       },
       {
+        "name": "LibCourseSchedule",
+        "description": "通用课程表解析转换引擎",
+        "url": "https://forum.smart-teach.cn/d/3945",
+        "productUrl": "https://github.com/DeepslateQAQ/LibCourseSchedule"
+      },
+      {
         "name": "LingYun Class Widgets 1",
         "description": "开源版",
         "url": "https://forum.smart-teach.cn/d/391",
@@ -1881,8 +1887,9 @@
         "name": "ExamDisplayScreen",
         "description": "局域网集控的考试大屏",
         "url": "https://forum.smart-teach.cn/d/3601",
-        "downloadUrl": "https://wwbou.lanzouq.com/iAo6U4ftycuf",
-        "downloadCode": "1530"
+        "productUrl": "https://github.com/YIGEZIJUE/ExamDisplayScreen",
+        "downloadUrl": "https://wwbou.lanzouq.com/iCFkX4ftycrc",
+        "downloadCode": "1d5c"
       },
       {
         "name": "FullScreenNotice",
@@ -2865,6 +2872,12 @@
         "description": "PPT 互操作 SDK",
         "url": "https://forum.smart-teach.cn/d/3033",
         "productUrl": "https://sfkgr.me/a/pptmon"
+      },
+      {
+        "name": "QMailDesk",
+        "description": "本地优先、轻量化且多服务商桌面邮件客户端",
+        "url": "https://forum.smart-teach.cn/d/3944",
+        "productUrl": "https://github.com/YIGEZIJUE/qmaildesk"
       },
       {
         "name": "Rin-UI",
