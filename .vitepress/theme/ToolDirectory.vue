@@ -144,9 +144,12 @@ const visibleCount = computed(() => visibleSections.value.reduce((total, section
         </div>
         <div v-else-if="loadError" class="empty">工具目录加载失败，请检查 tools.json。</div>
         <template v-else>
-            <div v-if="forumDown" class="forum-notice" role="status">
-                <i class="fa fa-triangle-exclamation" aria-hidden="true"></i>
-                <span>论坛目前无法访问（站点暂停或维护中），原帖链接已暂时禁用；项目、下载与在线入口不受影响。</span>
+            <div v-if="forumDown" class="forum-notice" role="alert">
+                <span class="forum-notice-icon" aria-hidden="true"><i class="fa fa-triangle-exclamation"></i></span>
+                <div class="forum-notice-body">
+                    <strong class="forum-notice-title">论坛暂时无法访问</strong>
+                    <span>站点可能已暂停或正在维护，<b>原帖链接已全部禁用</b>（{{ totalCount }} 项受影响）。卡片上的项目、下载与在线入口仍可正常使用。</span>
+                </div>
                 <button type="button" class="notice-retry" :disabled="forumChecking" @click="checkForum">
                     {{ forumChecking ? '检测中…' : '重新检测' }}
                 </button>
@@ -229,42 +232,117 @@ const visibleCount = computed(() => visibleSections.value.reduce((total, section
     margin-bottom: 1rem;
 }
 
-/* 论坛不可达提示条：原帖链接已被降级，项目/下载/在线入口照常 */
+/* 论坛不可达警告条：要一眼看得见，滚动时吸在顶栏下方。
+   配色走暖橙警示色，亮暗各一套，不跟卡片本身抢主色 */
 .forum-notice {
+    --notice-ink: #7c3a0d;
+    --notice-bg: #fdeeda;
+    --notice-border: #d98a3d;
+    --notice-solid: #b45309;
+    position: sticky;
+    top: 66px;
+    z-index: 20;
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: .5rem .6rem;
-    margin-bottom: .85rem;
-    border: 1px solid color-mix(in srgb, var(--color-accent) 35%, var(--color-border));
+    gap: .55rem .85rem;
+    margin-bottom: 1rem;
+    border: 1px solid var(--notice-border);
+    border-left: 5px solid var(--notice-solid);
     border-radius: 6px;
-    padding: .55rem .75rem;
-    background: color-mix(in srgb, var(--color-accent) 8%, var(--color-surface));
-    color: var(--color-text);
-    font-size: .82rem;
+    padding: .7rem .9rem;
+    background: var(--notice-bg);
+    box-shadow: 0 4px 14px rgba(120, 60, 10, 0.14);
+    color: var(--notice-ink);
+    font-size: .86rem;
     line-height: 1.6;
 }
 
-.forum-notice .fa {
-    color: var(--color-accent);
+html[data-theme='dark'] .forum-notice {
+    --notice-ink: #f7cf9e;
+    --notice-bg: #2b1b0e;
+    --notice-border: #8a5722;
+    --notice-solid: #e08a2e;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+}
+
+.forum-notice-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: var(--notice-solid);
+    color: #fff7e8;
+    font-size: 1rem;
+}
+
+.forum-notice-body {
+    display: flex;
+    flex: 1 1 220px;
+    flex-direction: column;
+    gap: .1rem;
+    min-width: 0;
+}
+
+.forum-notice-title {
+    color: var(--notice-ink);
+    font-size: 1rem;
+    letter-spacing: .02em;
+}
+
+.forum-notice-body b {
+    color: var(--notice-ink);
+    font-weight: 700;
 }
 
 .forum-notice .notice-retry {
     margin-left: auto;
     flex: 0 0 auto;
-    border: 1px solid var(--color-border);
+    border: 1px solid var(--notice-solid);
     border-radius: 4px;
-    padding: .15rem .5rem;
-    background: var(--color-surface);
-    color: var(--color-text);
+    padding: .3rem .75rem;
+    background: var(--notice-solid);
+    color: #fff7e8;
     font: inherit;
-    font-size: .76rem;
+    font-size: .8rem;
+    font-weight: 600;
     cursor: pointer;
+    transition: filter .2s ease;
+}
+
+.forum-notice .notice-retry:hover:not(:disabled) {
+    filter: brightness(1.08);
 }
 
 .forum-notice .notice-retry:disabled {
     opacity: .6;
     cursor: default;
+}
+
+@media (max-width: 640px) {
+    .forum-notice {
+        top: 62px;
+        padding: .6rem .7rem;
+        gap: .5rem .6rem;
+    }
+
+    .forum-notice-icon {
+        width: 28px;
+        height: 28px;
+        font-size: .85rem;
+    }
+
+    /* 第一行：图标 + 标题正文；「重新检测」落到下一行靠右 */
+    .forum-notice-body {
+        flex: 1 1 calc(100% - 40px);
+    }
+
+    .forum-notice .notice-retry {
+        margin-left: auto;
+    }
 }
 
 /* 论坛离线时卡片仍可点开项目/下载/在线，但整体不暗示「能进原帖」 */
