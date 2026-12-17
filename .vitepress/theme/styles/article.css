@@ -109,6 +109,66 @@
   color: var(--kratos-text-light);
 }
 
+/* Flarum 剧透（>!…!<）：解析成 <details>，默认收起、点标题展开 */
+.vp-doc details.spoiler {
+  margin: 0 0 18px;
+  border: 1px dashed var(--kratos-border);
+  border-radius: var(--kratos-radius);
+  padding: .5rem .9rem;
+  background: var(--kratos-primary-soft);
+}
+
+.vp-doc details.spoiler > summary {
+  cursor: pointer;
+  color: var(--kratos-text-light);
+  font-size: .9em;
+  list-style: none;
+}
+
+.vp-doc details.spoiler > summary::-webkit-details-marker {
+  display: none;
+}
+
+.vp-doc details.spoiler > summary::before {
+  content: '▸ ';
+  color: var(--kratos-primary);
+}
+
+.vp-doc details.spoiler[open] > summary::before {
+  content: '▾ ';
+}
+
+.vp-doc details.spoiler[open] > summary {
+  margin-bottom: .35rem;
+  color: var(--kratos-text);
+}
+
+.vp-doc details.spoiler .spoiler-body {
+  color: var(--kratos-text);
+}
+
+/* 行内剧透：默认用底色盖住文字，点击/聚焦/悬停才显出来 */
+.vp-doc .markdown-spoiler {
+  border-radius: 3px;
+  padding: 0 .2em;
+  background: var(--kratos-text);
+  color: transparent;
+  cursor: pointer;
+  transition: background-color .15s ease, color .15s ease;
+}
+
+.vp-doc .markdown-spoiler:hover,
+.vp-doc .markdown-spoiler:focus,
+.vp-doc .markdown-spoiler:focus-visible {
+  background: var(--kratos-primary-soft);
+  color: var(--kratos-text);
+  outline: none;
+}
+
+.vp-doc .markdown-spoiler * {
+  color: inherit;
+}
+
 /* 行内代码 */
 .vp-doc :not(pre) > code {
   padding: 2px 6px;

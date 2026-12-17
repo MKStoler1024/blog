@@ -118,6 +118,50 @@ const bilibiliVideo = (state: any, startLine: number, endLine: number, silent: b
   return true
 }
 
+/* Flarum 的剧透语法：一行 `>!内容!<`。
+   不处理的话会被当成普通引用块，把 `>!` 和 `!<` 原样露出来。
+   这里转成 <details> 折叠块：默认收起、点击展开。 */
+const spoilerBlock = (state: any, startLine: number, endLine: number, silent: boolean) => {
+  const start = state.bMarks[startLine] + state.tShift[startLine]
+  const end = state.eMarks[startLine]
+
+  // 缩进四格以上属于代码块，不转换
+  if (state.sCount[startLine] - state.blkIndent >= 4) return false
+
+  const line = state.src.slice(start, end).trim()
+  const match = line.match(/^>!([\s\S]*?)!<$/)
+  if (!match) return false
+  if (silent) return true
+
+  const token = state.push('spoiler', 'details', 0)
+  token.block = true
+  token.content = match[1].trim()
+  token.map = [startLine, startLine + 1]
+  token.markup = '>!'
+  state.line = startLine + 1
+  return true
+}
+
+/* 行内剧透：段子里夹的 `>!内容!<`，渲染成可点开的小块（CSS 负责遮住文字） */
+const inlineSpoiler = (state: any, silent: boolean) => {
+  const src = state.src.slice(state.pos)
+  const match = src.match(/^>!([\s\S]*?)!</)
+  if (!match) return false
+
+  if (!silent) {
+    const open = state.push('spoiler_inline_open', 'span', 1)
+    open.attrSet('class', 'markdown-spoiler')
+    open.attrSet('tabindex', '0')
+    open.attrSet('title', '剧透内容，点击或聚焦显示')
+    const inner: any[] = []
+    state.md.inline.parse(match[1], state.md, state.env, inner)
+    state.tokens.push(...inner)
+    state.push('spoiler_inline_close', 'span', -1)
+  }
+  state.pos += match[0].length
+  return true
+}
+
 export interface ThemeConfig {
   name?: string,
   cover?: string,
@@ -169,6 +213,9 @@ export default defineConfigWithTheme<ThemeConfig>({
     breaks: true,
     headers: true,
     config: md => {
+      md.block.ruler.before('blockquote', 'spoiler', spoilerBlock)
+      md.renderer.rules.spoiler = (tokens, index) =>
+        `<details class="spoiler"><summary>剧透内容 · 点击展开</summary><div class="spoiler-body">${md.renderInline(tokens[index].content)}</div></details>\n`
       md.block.ruler.before('paragraph', 'bilibili-video', bilibiliVideo)
       md.renderer.rules.bilibili_video = (tokens, index) => {
         const { bvid, page } = tokens[index].meta
@@ -177,6 +224,7 @@ export default defineConfigWithTheme<ThemeConfig>({
       }
       md.inline.ruler.before('link', 'upl-image-preview', uplImagePreview)
       md.inline.ruler.before('link', 'ruby-annotation', rubyAnnotation)
+      md.inline.ruler.before('link', 'spoiler', inlineSpoiler)
       md.use(container, 'navbox')
       md.use(githubAlerts)
       md.use(taskLists)
