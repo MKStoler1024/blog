@@ -14,6 +14,67 @@ const handleMissingUrl = (tool: Tool) => {
     window.alert(`${tool.name} 暂无可用地址，请等待后续补充。`)
 }
 
+/* ------------------------------------------------------------
+   论坛可用性探测
+   ------------------------------------------------------------
+   站点停运/暂停时并不是 5xx，而是所有路径都回 200 + 一张
+   「站点已暂停」的 HTML 页（实测 favicon.ico / api 都是 text/html）。
+   所以不能只看状态码：
+     1. 先请求 /api/discussions，只有 application/json 才算活；
+     2. 跨域被拦或接口异常时，退回用站点图标当图片解码——
+        真图片才会触发 onload，返回 HTML 会走 onerror。
+   两项都失败才判定不可达（宁可放行，也不误伤正常访问）。
+   ------------------------------------------------------------ */
+const FORUM_ORIGIN = 'https://forum.smart-teach.cn'
+const PROBE_TIMEOUT = 5000
+const forumDown = ref(false)
+const forumChecking = ref(false)
+
+const probeForumApi = async () => {
+    const controller = new AbortController()
+    const timer = window.setTimeout(() => controller.abort(), PROBE_TIMEOUT)
+    try {
+        const response = await fetch(`${FORUM_ORIGIN}/api/discussions?page%5Blimit%5D=1`, {
+            cache: 'no-store',
+            headers: { Accept: 'application/json' },
+            signal: controller.signal,
+        })
+        const type = response.headers.get('content-type') || ''
+        return response.ok && type.includes('json')
+    } catch {
+        return false
+    } finally {
+        window.clearTimeout(timer)
+    }
+}
+
+const probeForumIcon = (path: string) => new Promise<boolean>((resolve) => {
+    const img = new Image()
+    const finish = (ok: boolean) => {
+        img.onload = img.onerror = null
+        resolve(ok)
+    }
+    const timer = window.setTimeout(() => finish(false), PROBE_TIMEOUT)
+    img.onload = () => { window.clearTimeout(timer); finish(true) }
+    img.onerror = () => { window.clearTimeout(timer); finish(false) }
+    img.src = `${FORUM_ORIGIN}${path}?probe=${Date.now()}`
+})
+
+const checkForum = async () => {
+    if (forumChecking.value) return
+    forumChecking.value = true
+    let alive = await probeForumApi()
+    if (!alive) {
+        alive = await probeForumIcon('/favicon.ico') || await probeForumIcon('/assets/favicons/favicon.ico')
+    }
+    forumDown.value = !alive
+    forumChecking.value = false
+}
+
+const handleForumDown = (tool: Tool) => {
+    window.alert(`论坛暂时无法访问，原帖链接已禁用。\n「${tool.name}」的项目 / 下载 / 在线入口仍可使用。`)
+}
+
 // 网盘提取码：点一下复制，按钮文字临时变成「已复制」
 const copiedKey = ref('')
 let copiedTimer: number | undefined
@@ -39,6 +100,8 @@ const copyCode = async (tool: Tool) => {
 }
 
 onMounted(async () => {
+    // 目录和论坛探测并行跑，探测慢不阻塞列表显示
+    void checkForum()
     try {
         const response = await fetch('/tools.json')
         if (!response.ok) throw new Error(`tools.json: ${response.status}`)
@@ -81,6 +144,13 @@ const visibleCount = computed(() => visibleSections.value.reduce((total, section
         </div>
         <div v-else-if="loadError" class="empty">工具目录加载失败，请检查 tools.json。</div>
         <template v-else>
+            <div v-if="forumDown" class="forum-notice" role="status">
+                <i class="fa fa-triangle-exclamation" aria-hidden="true"></i>
+                <span>论坛目前无法访问（站点暂停或维护中），原帖链接已暂时禁用；项目、下载与在线入口不受影响。</span>
+                <button type="button" class="notice-retry" :disabled="forumChecking" @click="checkForum">
+                    {{ forumChecking ? '检测中…' : '重新检测' }}
+                </button>
+            </div>
             <div class="directory-toolbar">
                 <label class="search-box"><i class="fa fa-search" aria-hidden="true"></i><input v-model="query" type="search"
                         placeholder="搜索软件名称或用途" aria-label="搜索工具" /></label>
@@ -98,21 +168,24 @@ const visibleCount = computed(() => visibleSections.value.reduce((total, section
                     <h2>{{ section.name }} <small>{{ section.tools.length }}</small></h2>
                     <div class="tool-grid">
                             <template v-for="tool in section.tools" :key="tool.name">
-                                <div class="tool-card" :class="{ archived: tool.archived, featured: tool.featured, unavailable: !tool.url }">
+                                <div class="tool-card" :class="{ archived: tool.archived, featured: tool.featured, unavailable: !tool.url, 'forum-off': forumDown && !!tool.url }">
                                     <span v-if="tool.featured" class="ribbon" title="精华推荐">
                                         <i class="fa fa-star" aria-hidden="true"></i>精华
                                     </span>
                                     <!-- 整卡点击热区：铺满卡片，让右侧箭头、卡片留白处点击也能跳转；
-                                         它只是热区，对读屏与 Tab 隐藏，真正的链接仍是下面的 tool-copy -->
-                                    <a v-if="tool.url" class="tool-hit" :href="tool.url" target="_blank" rel="noreferrer"
+                                         它只是热区，对读屏与 Tab 隐藏，真正的链接仍是下面的 tool-copy。
+                                         论坛不可达时降级成按钮，避免把用户送进「站点已暂停」的页面 -->
+                                    <a v-if="tool.url && !forumDown" class="tool-hit" :href="tool.url" target="_blank" rel="noreferrer"
                                         aria-hidden="true" tabindex="-1"></a>
                                     <button v-else class="tool-hit" type="button" aria-hidden="true" tabindex="-1"
-                                        @click="handleMissingUrl(tool)"></button>
-                                    <a v-if="tool.url" class="tool-copy" :href="tool.url" target="_blank" rel="noreferrer">
+                                        @click="forumDown && tool.url ? handleForumDown(tool) : handleMissingUrl(tool)"></button>
+                                    <a v-if="tool.url && !forumDown" class="tool-copy" :href="tool.url" target="_blank" rel="noreferrer">
                                         <strong>{{ tool.name }}</strong><span>{{ tool.description || '查看原帖' }}</span>
                                     </a>
-                                    <button v-else class="tool-copy" type="button" @click="handleMissingUrl(tool)">
-                                        <strong>{{ tool.name }}</strong><span>{{ tool.description || '暂无地址' }}</span>
+                                    <button v-else class="tool-copy" type="button"
+                                        @click="forumDown && tool.url ? handleForumDown(tool) : handleMissingUrl(tool)">
+                                        <strong>{{ tool.name }}</strong>
+                                        <span>{{ tool.description || (forumDown && tool.url ? '论坛暂不可访问' : '暂无地址') }}</span>
                                     </button>
                                     <span class="tool-side">
                                         <a v-if="tool.productUrl" class="side-link is-project" :href="tool.productUrl"
@@ -128,6 +201,7 @@ const visibleCount = computed(() => visibleSections.value.reduce((total, section
                                         </button>
                                         <span v-if="tool.archived" class="status">已归档</span>
                                         <span v-else-if="!tool.url" class="status">暂无地址</span>
+                                        <span v-else-if="forumDown" class="status is-offline">论坛离线</span>
                                         <span v-else class="arrow" aria-hidden="true">↗</span>
                                     </span>
                                 </div>
@@ -153,6 +227,59 @@ const visibleCount = computed(() => visibleSections.value.reduce((total, section
     align-items: center;
     gap: .65rem;
     margin-bottom: 1rem;
+}
+
+/* 论坛不可达提示条：原帖链接已被降级，项目/下载/在线入口照常 */
+.forum-notice {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .5rem .6rem;
+    margin-bottom: .85rem;
+    border: 1px solid color-mix(in srgb, var(--color-accent) 35%, var(--color-border));
+    border-radius: 6px;
+    padding: .55rem .75rem;
+    background: color-mix(in srgb, var(--color-accent) 8%, var(--color-surface));
+    color: var(--color-text);
+    font-size: .82rem;
+    line-height: 1.6;
+}
+
+.forum-notice .fa {
+    color: var(--color-accent);
+}
+
+.forum-notice .notice-retry {
+    margin-left: auto;
+    flex: 0 0 auto;
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    padding: .15rem .5rem;
+    background: var(--color-surface);
+    color: var(--color-text);
+    font: inherit;
+    font-size: .76rem;
+    cursor: pointer;
+}
+
+.forum-notice .notice-retry:disabled {
+    opacity: .6;
+    cursor: default;
+}
+
+/* 论坛离线时卡片仍可点开项目/下载/在线，但整体不暗示「能进原帖」 */
+.tool-card.forum-off .tool-copy {
+    cursor: default;
+}
+
+.tool-card.forum-off:hover {
+    border-color: var(--color-border);
+    background: var(--color-surface);
+}
+
+.status.is-offline {
+    border: 1px dashed var(--color-border);
+    background: transparent;
 }
 
 .search-box {
