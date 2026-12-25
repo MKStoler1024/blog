@@ -77,6 +77,12 @@
         "productUrl": "https://github.com/YU322142/ClassIsland"
       },
       {
+        "name": "ClassIsland 插件港",
+        "description": "",
+        "url": "https://forum.smart-teach.cn/d/3964",
+        "productUrl": "https://classisland-plugins.app.workbuddy.host/?sharecode=52EX4VKITY"
+      },
+      {
         "name": "ClassIsland 档案编辑器",
         "description": "",
         "url": "https://forum.smart-teach.cn/d/3640",
@@ -770,6 +776,12 @@
         "productUrl": "https://github.com/clover-yan/Ink-Canvas-Plus"
       },
       {
+        "name": "InkCanvasForClass v6",
+        "description": "",
+        "url": "https://forum.smart-teach.cn/d/3986",
+        "productUrl": "https://gitlab.com/dubiousdubiuniverse/inkcanvasforclass/v6"
+      },
+      {
         "name": "InkCanvasForClass-Remastered",
         "url": "https://forum.smart-teach.cn/d/835",
         "productUrl": "https://github.com/LiuYan-xwx/InkCanvasForClass-Remastered"
@@ -924,6 +936,12 @@
         "description": "屏幕批注与白板",
         "url": "https://forum.smart-teach.cn/d/3193",
         "productUrl": "https://dubi906w.itch.io/ziggydraw"
+      },
+      {
+        "name": "默默板书",
+        "description": "自动分页板书工具",
+        "url": "https://forum.smart-teach.cn/d/4019",
+        "productUrl": "https://momobanshu.com"
       },
       {
         "name": "智绘教 Inkeys",
@@ -2083,7 +2101,8 @@
         "name": "smart-teach-forum",
         "description": "第三方安卓客户端",
         "url": "https://forum.smart-teach.cn/d/3762",
-        "productUrl": "https://github.com/Zenoblue-moon/smart-teach-forum"
+        "productUrl": "https://github.com/Zenoblue-moon/smart-teach-forum",
+        "downloadUrl": "https://flutterstcn.us.ci/download"
       },
       {
         "name": "SmartTeachForumOnHarmonyOS",
@@ -2478,6 +2497,12 @@
         "productUrl": "https://github.com/SnowCodeDev/SecureVault"
       },
       {
+        "name": "Shot No Track",
+        "description": "隐私相机",
+        "url": "https://forum.smart-teach.cn/d/4045",
+        "productUrl": "https://github.com/winfunan/shotnotrack"
+      },
+      {
         "name": "Sidebar for Class",
         "description": "侧边栏程序",
         "url": "https://forum.smart-teach.cn/d/1216",
@@ -2590,6 +2615,12 @@
         "description": "",
         "url": "https://forum.smart-teach.cn/d/3664/21",
         "downloadUrl": "https://wwans.lanzoub.com/i4ktJ4heexfi"
+      },
+      {
+        "name": "图书馆电脑管理",
+        "description": "",
+        "url": "https://forum.smart-teach.cn/d/4054",
+        "downloadUrl": "https://pan.huang1111.cn/s/RDDVQFB"
       },
       {
         "name": "网页倍速快捷键脚本",
@@ -2923,6 +2954,13 @@
         "productUrl": "https://github.com/xuanxuan1231/StatusInsights-Client"
       },
       {
+        "name": "StarTennessine",
+        "description": "浏览器新标签页扩展",
+        "url": "https://forum.smart-teach.cn/d/4027",
+        "productUrl": "https://github.com/unnuTechnology/StarTennessine",
+        "downloadUrl": "https://addons.mozilla.org/zh-CN/firefox/addon/startennessine"
+      },
+      {
         "name": "SumitsugiFont",
         "description": "合并 Inter/Fira Code + 尙古黑体",
         "url": "https://forum.smart-teach.cn/d/3750",
@@ -2933,6 +2971,12 @@
         "description": "票卡解析",
         "url": "https://forum.smart-teach.cn/d/3282",
         "productUrl": "https://github.com/TrafArch/TrafArch"
+      },
+      {
+        "name": "TurrisEburneaTemplate",
+        "description": "仓库模板",
+        "url": "https://forum.smart-teach.cn/d/3968/7",
+        "productUrl": "https://github.com/MacroMeng/TurrisEburneaTemplate"
       },
       {
         "name": "UIA-UF",
