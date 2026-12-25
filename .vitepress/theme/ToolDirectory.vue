@@ -25,7 +25,7 @@ const handleMissingUrl = (tool: Tool) => {
         真图片才会触发 onload，返回 HTML 会走 onerror。
    两项都失败才判定不可达（宁可放行，也不误伤正常访问）。
    ------------------------------------------------------------ */
-const FORUM_ORIGIN = 'https://forum.smart-teach.cn'
+const FORUM_ORIGIN = 'https://stcn.tjhzzc.cn'
 const PROBE_TIMEOUT = 5000
 const forumDown = ref(false)
 const forumChecking = ref(false)
